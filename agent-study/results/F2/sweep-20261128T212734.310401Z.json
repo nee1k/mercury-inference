@@ -1,0 +1,17 @@
+{
+  "config": "F2",
+  "run_id": "20261128T212734.310401Z",
+  "phase": "full",
+  "ready": [
+    "results/F2/gpu2-20261128T212734.310401Z-ready.json",
+    "results/F2/gpu3-20261128T212734.310401Z-ready.json"
+  ],
+  "results": {
+    "24": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json"
+  },
+  "status": "complete",
+  "prelaunch": "results/F2/prelaunch-20261128T212734.310401Z.json",
+  "onset_s": 24,
+  "queueing_onset_s": 24,
+  "cleanup": "results/F2/released-20261128T213742.098786Z.json"
+}

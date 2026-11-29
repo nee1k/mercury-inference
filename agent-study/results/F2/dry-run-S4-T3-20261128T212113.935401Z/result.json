@@ -1,0 +1,404 @@
+{
+  "run": {
+    "config": "F2",
+    "phase": "dry-run",
+    "sessions": 4,
+    "turns": 3,
+    "run_id": "20261128T212113.935401Z",
+    "model": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "vllm_version": "0.21.0",
+    "seed": 0,
+    "calibration": {
+      "system": {
+        "words": 1998,
+        "sample_tokens": 2048,
+        "target_tokens": 2048
+      },
+      "task": {
+        "words": 1006,
+        "sample_tokens": 1024,
+        "target_tokens": 1024
+      },
+      "tool": {
+        "words": 2021,
+        "sample_tokens": 2048,
+        "target_tokens": 2048
+      }
+    },
+    "router_mode": "sticky",
+    "replicas": [
+      "http://localhost:8120",
+      "http://localhost:8121"
+    ],
+    "replica_gpus": {
+      "http://localhost:8120": 2,
+      "http://localhost:8121": 3
+    },
+    "routing": {
+      "distinct_sessions_served": {
+        "http://localhost:8120": 4,
+        "http://localhost:8121": 2
+      },
+      "final_sticky_assignments": {
+        "http://localhost:8120": [
+          "s04-00",
+          "s04-01",
+          "s04-02",
+          "s04-03"
+        ],
+        "http://localhost:8121": []
+      },
+      "assigned_sessions": {
+        "http://localhost:8120": 4,
+        "http://localhost:8121": 0
+      }
+    },
+    "errors": 0,
+    "attempted": 12,
+    "elapsed_seconds": 22.40344653930515,
+    "status": "complete"
+  },
+  "path": "results/F2/dry-run-S4-T3-20261128T212113.935401Z/run.json",
+  "first_p50": 0.460172173101455,
+  "first_p95": 0.5363026472274214,
+  "later_p50": 0.8217220953665674,
+  "later_p95": 1.0753382571041583,
+  "e2e_p95": 8.066184091148898,
+  "valid": true,
+  "counter_increases": {
+    "vllm:num_preemptions_total": 0,
+    "vllm:prefix_cache_hits_total": 36048,
+    "vllm:prefix_cache_queries_total": 65206
+  },
+  "preemptions": 0,
+  "request_hit_pct": 55.283256142072815,
+  "prefix_hit_pct": 55.283256142072815,
+  "prefix_hit_rate": 0.5528325614207281,
+  "peak_kv": 0.10354935321480918,
+  "peak_waiting": 0.0,
+  "peak_running": {
+    "http://localhost:8120": 4.0,
+    "http://localhost:8121": 2.0
+  },
+  "context_max": 8111,
+  "context_min": 8054,
+  "by_turn": {
+    "1": {
+      "http://localhost:8120": 2,
+      "http://localhost:8121": 2
+    },
+    "2": {
+      "http://localhost:8120": 4
+    },
+    "3": {
+      "http://localhost:8120": 4
+    }
+  },
+  "turns_path": "results/F2/dry-run-S4-T3-20261128T212113.935401Z/turns.jsonl",
+  "metrics_path": "results/F2/dry-run-S4-T3-20261128T212113.935401Z/metrics.jsonl",
+  "failover": {
+    "first_success_by_moved_session": {
+      "s04-02": {
+        "turn": 2,
+        "prompt_tokens": 5405,
+        "cached_tokens": 2064,
+        "ttft_seconds": 1.0754726007580757,
+        "original_turn_to_token_s": 1.4603118784725666,
+        "dispatch_to_token_s": 1.02239491045475
+      },
+      "s04-01": {
+        "turn": 2,
+        "prompt_tokens": 5451,
+        "cached_tokens": 2064,
+        "ttft_seconds": 1.0750887617468834,
+        "original_turn_to_token_s": 1.4605823988094926,
+        "dispatch_to_token_s": 1.0217036381363869
+      }
+    },
+    "moved_sessions": 2,
+    "failed_requests": 2,
+    "retried_requests": 2,
+    "first_moved_dispatch_monotonic": 5705705.404433691,
+    "detect_time_s": 0.06015940196812153,
+    "failed_probe_monotonic": 5705705.404384789,
+    "probe_delay_s": 0.06011050008237362,
+    "first_moved_ttft_p50_s": 1.0752806812524796,
+    "first_moved_ttft_p95_s": 1.075453408807516,
+    "first_moved_ttft_max_s": 1.0754726007580757,
+    "survivor_preemptions": 0,
+    "survivor_baseline": {
+      "replica": "http://localhost:8120",
+      "timestamp": "20261128T212701.315143Z",
+      "vllm_version": "0.21.0",
+      "metrics": {
+        "vllm:num_preemptions_total": 0.0,
+        "vllm:prefix_cache_hits_total": 2064.0,
+        "vllm:prefix_cache_queries_total": 6205.0,
+        "vllm:kv_cache_usage_perc": 0.013445485248199884,
+        "vllm:num_requests_waiting": 0.0,
+        "vllm:num_requests_running": 1.0,
+        "vllm:external_prefix_cache_hits_total": 0.0,
+        "vllm:external_prefix_cache_queries_total": 0.0
+      },
+      "monotonic": 5705704.439430195,
+      "elapsed_seconds": 6.099617846310139
+    },
+    "survivor_first_post_sample": {
+      "replica": "http://localhost:8120",
+      "timestamp": "20261128T212702.325378Z",
+      "vllm_version": "0.21.0",
+      "metrics": {
+        "vllm:num_preemptions_total": 0.0,
+        "vllm:prefix_cache_hits_total": 8208.0,
+        "vllm:prefix_cache_queries_total": 17050.0,
+        "vllm:kv_cache_usage_perc": 0.035047473395781514,
+        "vllm:num_requests_waiting": 0.0,
+        "vllm:num_requests_running": 2.0,
+        "vllm:external_prefix_cache_hits_total": 0.0,
+        "vllm:external_prefix_cache_queries_total": 0.0
+      },
+      "monotonic": 5705705.384857126,
+      "elapsed_seconds": 7.045044766739011
+    },
+    "victim_last_sample": {
+      "replica": "http://localhost:8121",
+      "timestamp": "20261128T212701.414696Z",
+      "vllm_version": "0.21.0",
+      "metrics": {
+        "vllm:num_preemptions_total": 0.0,
+        "vllm:prefix_cache_hits_total": 2064.0,
+        "vllm:prefix_cache_queries_total": 6205.0,
+        "vllm:kv_cache_usage_perc": 0.013445485248199884,
+        "vllm:num_requests_waiting": 0.0,
+        "vllm:num_requests_running": 1.0,
+        "vllm:external_prefix_cache_hits_total": 0.0,
+        "vllm:external_prefix_cache_queries_total": 0.0
+      },
+      "monotonic": 5705704.468830471,
+      "elapsed_seconds": 6.129018121398985
+    },
+    "survivor_peak_kv": 0.10354935321480918,
+    "survivor_peak_waiting": 0,
+    "resident_later_p95_s": 0.6515705823898315,
+    "router_queue_peak": 0,
+    "router_peak_held": 4,
+    "admissions": {},
+    "router_longest_wait_s": 0,
+    "replay_start_monotonic": 5705698.33981247,
+    "kill_monotonic": 5705705.344274289,
+    "kill_elapsed_s": 7.004461819306016,
+    "target_elapsed_s": null,
+    "timing_source": "results/C2/full-S24-T8-20261127T073708.471166Z/result.json",
+    "probes": [
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705698.348532727,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8121",
+        "monotonic": 5705698.355694277,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705699.457691566,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8121",
+        "monotonic": 5705699.526119756,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705700.457305668,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8121",
+        "monotonic": 5705700.55275359,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705701.36526946,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8121",
+        "monotonic": 5705701.417508829,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705702.363644018,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8121",
+        "monotonic": 5705702.397828514,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705703.347947108,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8121",
+        "monotonic": 5705703.359209157,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705704.421658251,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8121",
+        "monotonic": 5705704.453565898,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705705.374597891,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8121",
+        "monotonic": 5705705.404375104,
+        "ok": false
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705706.347373941,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705707.374373707,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705708.349689646,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705709.357519068,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705710.362617638,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705711.389471177,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705712.364768699,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705713.381748274,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705714.371202048,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705715.343866042,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705716.38496138,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705717.375587229,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705718.358380535,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705719.435068725,
+        "ok": true
+      },
+      {
+        "replica": "http://localhost:8120",
+        "monotonic": 5705720.456100367,
+        "ok": true
+      }
+    ],
+    "victim_process": {
+      "pid": 406244,
+      "ppid": 405724,
+      "start_ticks": 570537919,
+      "uid": 16448,
+      "state": "R",
+      "boot_id": "826351a2-b064-47e5-b0ff-336ab44b5862",
+      "config": "F2",
+      "gpu": 3,
+      "port": 8121,
+      "run_id": "20261128T212113.935401Z",
+      "base_url": "http://localhost:8121",
+      "gpu_uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+      "idle_used_mib": 0.0,
+      "model": "Qwen/Qwen3-32B",
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+      "vllm_version": "0.21.0",
+      "name": "gpu3",
+      "log": "results/F2/gpu3-20261128T212113.935401Z.log",
+      "started_at": "20261128T212136.176847Z"
+    },
+    "victim_children": [
+      {
+        "pid": 410329,
+        "ppid": 406244,
+        "start_ticks": 570553864,
+        "uid": 16448,
+        "state": "S",
+        "boot_id": "826351a2-b064-47e5-b0ff-336ab44b5862"
+      },
+      {
+        "pid": 410336,
+        "ppid": 406244,
+        "start_ticks": 570553868,
+        "uid": 16448,
+        "state": "S",
+        "boot_id": "826351a2-b064-47e5-b0ff-336ab44b5862"
+      },
+      {
+        "pid": 413985,
+        "ppid": 410336,
+        "start_ticks": 570562323,
+        "uid": 16448,
+        "state": "S",
+        "boot_id": "826351a2-b064-47e5-b0ff-336ab44b5862"
+      }
+    ],
+    "original_assignments": {
+      "s04-03": "http://localhost:8120",
+      "s04-02": "http://localhost:8121",
+      "s04-00": "http://localhost:8120",
+      "s04-01": "http://localhost:8121"
+    }
+  }
+}

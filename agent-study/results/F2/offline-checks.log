@@ -1,0 +1,21 @@
+test_c4_host_release_uses_prelaunch_minimum (test_study.StudyTests.test_c4_host_release_uses_prelaunch_minimum) ... ok
+test_c4_memory_threshold (test_study.StudyTests.test_c4_memory_threshold) ... ok
+test_c4_transfer_labels_and_external_resets (test_study.StudyTests.test_c4_transfer_labels_and_external_resets) ... ok
+test_cached_tokens (test_study.StudyTests.test_cached_tokens) ... ok
+test_down_replica_moves_once (test_study.StudyTests.test_down_replica_moves_once) ... ok
+test_failed_fp8_checks_save_checkpoint_and_skip_sweep (test_study.StudyTests.test_failed_fp8_checks_save_checkpoint_and_skip_sweep) ... Starting C3 full on GPUs [2, 3], replicas ('http://localhost:8120', 'http://localhost:8121')
+Checkpoint evidence: /tmp/tmpo7ebbx0h/C3/sweep-test.json
+ok
+test_raw_metrics_and_onset (test_study.StudyTests.test_raw_metrics_and_onset) ... ok
+test_round_robin_only_counts_adjacent_successes (test_study.StudyTests.test_round_robin_only_counts_adjacent_successes) ... ok
+test_saved_flags_and_metric_presence (test_study.StudyTests.test_saved_flags_and_metric_presence) ... ok
+test_startup_evidence_and_paper_entry (test_study.StudyTests.test_startup_evidence_and_paper_entry) ... ok
+test_sticky_split_and_reset (test_study.StudyTests.test_sticky_split_and_reset) ... ok
+test_fifo (test_failover.FailoverTest.test_fifo) ... ok
+test_interrupted_stream_client_retry (test_failover.FailoverTest.test_interrupted_stream_client_retry) ... ok
+test_sample_boundary_and_latencies (test_failover.FailoverTest.test_sample_boundary_and_latencies) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.041s
+
+OK

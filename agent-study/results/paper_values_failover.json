@@ -1,0 +1,326 @@
+{
+  "f2_target_elapsed_s": {
+    "value": "50.44882232742384",
+    "display": "50.449",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Scheduled injection time from replay start, seconds"
+  },
+  "f2_kill_time_s": {
+    "value": "50.45016416814178",
+    "display": "50.450",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Actual SIGKILL time from replay start, seconds"
+  },
+  "f2_kill_elapsed_s": {
+    "value": "50.45016416814178",
+    "display": "50.450",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Actual SIGKILL time from replay start, seconds"
+  },
+  "f2_router_peak_held": {
+    "value": "24",
+    "display": "24",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Peak sessions holding a survivor slot"
+  },
+  "f2_moved_sessions": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Sessions completing a turn on the survivor after original assignment to GPU 3"
+  },
+  "f2_failed_requests": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Failed upstream attempts, including interrupted streams"
+  },
+  "f2_retried_requests": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Client retry attempts"
+  },
+  "f2_detect_time_s": {
+    "value": "0.5738051626831293",
+    "display": "0.574",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Seconds from SIGKILL to first moved dispatch"
+  },
+  "f2_probe_delay_s": {
+    "value": "0.5737376930192113",
+    "display": "0.574",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Seconds from SIGKILL to first failed GPU 3 health check"
+  },
+  "f2_first_moved_ttft_p50_s": {
+    "value": "11.37867996841669",
+    "display": "11.379",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Median first moved turn TTFT from survivor request start, seconds"
+  },
+  "f2_first_moved_ttft_p95_s": {
+    "value": "18.032253498444334",
+    "display": "18.032",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "P95 first moved turn TTFT from survivor request start, seconds"
+  },
+  "f2_first_moved_ttft_max_s": {
+    "value": "19.175453855656087",
+    "display": "19.175",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Maximum first moved turn TTFT from survivor request start, seconds"
+  },
+  "f2_survivor_preemptions": {
+    "value": "2",
+    "display": "2",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "GPU 2 preemption increase since the final pre-kill sample"
+  },
+  "f2_survivor_peak_waiting": {
+    "value": "11",
+    "display": "11",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Post-kill peak sampled GPU 2 engine waiting requests"
+  },
+  "f2_survivor_peak_kv": {
+    "value": "0.9998725546421972",
+    "display": "1.000",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Post-kill peak sampled GPU 2 KV fraction"
+  },
+  "f2_resident_later_p95_s": {
+    "value": "30.809111560462043",
+    "display": "30.809",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Later-turn p95 TTFT for resident requests started after injection, seconds"
+  },
+  "f2_router_queue_peak": {
+    "value": "0",
+    "display": "0",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Peak distinct displaced sessions waiting for router admission"
+  },
+  "f2_router_longest_wait_s": {
+    "value": "0",
+    "display": "0",
+    "source": "results/F2/full-S24-T8-20261128T212734.310401Z/result.json",
+    "what": "Longest displaced session admission wait in seconds"
+  },
+  "f2cap_target_elapsed_s": {
+    "value": "50.44882232742384",
+    "display": "50.449",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Scheduled injection time from replay start, seconds"
+  },
+  "f2cap_kill_time_s": {
+    "value": "50.45121752470732",
+    "display": "50.451",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Actual SIGKILL time from replay start, seconds"
+  },
+  "f2cap_kill_elapsed_s": {
+    "value": "50.45121752470732",
+    "display": "50.451",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Actual SIGKILL time from replay start, seconds"
+  },
+  "f2cap_router_peak_held": {
+    "value": "14",
+    "display": "14",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Peak sessions holding a survivor slot"
+  },
+  "f2cap_moved_sessions": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Sessions completing a turn on the survivor after original assignment to GPU 3"
+  },
+  "f2cap_failed_requests": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Failed upstream attempts, including interrupted streams"
+  },
+  "f2cap_retried_requests": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Client retry attempts"
+  },
+  "f2cap_detect_time_s": {
+    "value": "0.5692898733541369",
+    "display": "0.569",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Seconds from SIGKILL to first moved dispatch"
+  },
+  "f2cap_probe_delay_s": {
+    "value": "0.5691857589408755",
+    "display": "0.569",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Seconds from SIGKILL to first failed GPU 3 health check"
+  },
+  "f2cap_first_moved_ttft_p50_s": {
+    "value": "60.50412184977904",
+    "display": "60.504",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Median first moved turn TTFT from survivor request start, seconds"
+  },
+  "f2cap_first_moved_ttft_p95_s": {
+    "value": "70.8361463443376",
+    "display": "70.836",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "P95 first moved turn TTFT from survivor request start, seconds"
+  },
+  "f2cap_first_moved_ttft_max_s": {
+    "value": "71.36187126114964",
+    "display": "71.362",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Maximum first moved turn TTFT from survivor request start, seconds"
+  },
+  "f2cap_survivor_preemptions": {
+    "value": "0",
+    "display": "0",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "GPU 2 preemption increase since the final pre-kill sample"
+  },
+  "f2cap_survivor_peak_waiting": {
+    "value": "2",
+    "display": "2",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Post-kill peak sampled GPU 2 engine waiting requests"
+  },
+  "f2cap_survivor_peak_kv": {
+    "value": "0.9539285031542726",
+    "display": "0.954",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Post-kill peak sampled GPU 2 KV fraction"
+  },
+  "f2cap_resident_later_p95_s": {
+    "value": "2.590385966002941",
+    "display": "2.590",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Later-turn p95 TTFT for resident requests started after injection, seconds"
+  },
+  "f2cap_router_queue_peak": {
+    "value": "10",
+    "display": "10",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Peak distinct displaced sessions waiting for router admission"
+  },
+  "f2cap_router_longest_wait_s": {
+    "value": "65.13890369888395",
+    "display": "65.139",
+    "source": "results/F2-cap/full-S24-T8-20261128T213752.845907Z/result.json",
+    "what": "Longest displaced session admission wait in seconds"
+  },
+  "f3_target_elapsed_s": {
+    "value": "50.44882232742384",
+    "display": "50.449",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Scheduled injection time from replay start, seconds"
+  },
+  "f3_kill_time_s": {
+    "value": "50.4504593256861",
+    "display": "50.450",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Actual SIGKILL time from replay start, seconds"
+  },
+  "f3_kill_elapsed_s": {
+    "value": "50.4504593256861",
+    "display": "50.450",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Actual SIGKILL time from replay start, seconds"
+  },
+  "f3_router_peak_held": {
+    "value": "24",
+    "display": "24",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Peak sessions holding a survivor slot"
+  },
+  "f3_moved_sessions": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Sessions completing a turn on the survivor after original assignment to GPU 3"
+  },
+  "f3_failed_requests": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Failed upstream attempts, including interrupted streams"
+  },
+  "f3_retried_requests": {
+    "value": "12",
+    "display": "12",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Client retry attempts"
+  },
+  "f3_detect_time_s": {
+    "value": "0.5590431811287999",
+    "display": "0.559",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Seconds from SIGKILL to first moved dispatch"
+  },
+  "f3_probe_delay_s": {
+    "value": "0.5589709039777517",
+    "display": "0.559",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Seconds from SIGKILL to first failed GPU 3 health check"
+  },
+  "f3_first_moved_ttft_p50_s": {
+    "value": "10.026861591730267",
+    "display": "10.027",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Median first moved turn TTFT from survivor request start, seconds"
+  },
+  "f3_first_moved_ttft_p95_s": {
+    "value": "17.563819567440078",
+    "display": "17.564",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "P95 first moved turn TTFT from survivor request start, seconds"
+  },
+  "f3_first_moved_ttft_max_s": {
+    "value": "17.946665465831757",
+    "display": "17.947",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Maximum first moved turn TTFT from survivor request start, seconds"
+  },
+  "f3_survivor_preemptions": {
+    "value": "0",
+    "display": "0",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "GPU 2 preemption increase since the final pre-kill sample"
+  },
+  "f3_survivor_peak_waiting": {
+    "value": "9",
+    "display": "9",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Post-kill peak sampled GPU 2 engine waiting requests"
+  },
+  "f3_survivor_peak_kv": {
+    "value": "0.7401236141200459",
+    "display": "0.740",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Post-kill peak sampled GPU 2 KV fraction"
+  },
+  "f3_resident_later_p95_s": {
+    "value": "2.534421562124044",
+    "display": "2.534",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Later-turn p95 TTFT for resident requests started after injection, seconds"
+  },
+  "f3_router_queue_peak": {
+    "value": "0",
+    "display": "0",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Peak distinct displaced sessions waiting for router admission"
+  },
+  "f3_router_longest_wait_s": {
+    "value": "0",
+    "display": "0",
+    "source": "results/F3/full-S24-T8-20261129T025746.294302Z/result.json",
+    "what": "Longest displaced session admission wait in seconds"
+  }
+}

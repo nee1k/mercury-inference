@@ -155,7 +155,7 @@ def cached_tokens(usage):
     return (usage.get("prompt_tokens_details") or {}).get("cached_tokens") or 0
 
 
-def stream_turn(router, messages, session, abort):
+def stream_turn(router, messages, session, abort, *, headers=None, on_token=None):
     start = time.monotonic()
     ttft = None
     replica = None
@@ -167,7 +167,7 @@ def stream_turn(router, messages, session, abort):
     try:
         with request(router, "/v1/chat/completions",
                      {**REQUEST_SETTINGS, "messages": messages},
-                     headers={"x-session-id": session}, timeout=185) as response:
+                     headers={"x-session-id": session, **(headers or {})}, timeout=185) as response:
             replica = response.headers.get("X-Replica")
             for event in sse_events(response, status):
                 if abort.is_set():
@@ -181,6 +181,8 @@ def stream_turn(router, messages, session, abort):
                     if text or delta.get("reasoning_content") or delta.get("reasoning"):
                         if ttft is None:
                             ttft = time.monotonic() - start
+                            if on_token:
+                                on_token(replica)
                     if text:
                         content.append(text)
                     finish = choice.get("finish_reason") or finish
@@ -197,7 +199,7 @@ def stream_turn(router, messages, session, abort):
         error = "out of memory" if OOM.search(str(exc)) else type(exc).__name__
     usage = usage or {}
     return {
-        "session": session, "ttft_seconds": ttft,
+        "session": session, "start_monotonic": start, "ttft_seconds": ttft,
         "end_to_end_seconds": time.monotonic() - start,
         "prompt_tokens": usage.get("prompt_tokens"), "cached_tokens": cached_tokens(usage),
         "completion_tokens": usage.get("completion_tokens"), "replica": replica,

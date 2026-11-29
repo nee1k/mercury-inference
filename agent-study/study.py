@@ -40,6 +40,8 @@ CONFIGS = {
     "C3": ("sticky", ("--kv-cache-dtype", "fp8", *TOOL_FLAGS)),
     "C4": ("sticky", ("--kv-offloading-size", "100", "--kv-offloading-backend", "native", *TOOL_FLAGS)),
 }
+FAILOVER_BASE = {"F2": "C2", "F2-cap": "C2", "F3": "C3"}
+CONFIGS.update({name: CONFIGS[base] for name, base in FAILOVER_BASE.items()})
 REQUEST_SETTINGS = {
     "model": MODEL,
     "temperature": 0,

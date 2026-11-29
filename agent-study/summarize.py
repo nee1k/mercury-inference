@@ -6,7 +6,7 @@ import json
 import os
 
 from replay import COUNTERS, EXTERNAL_COUNTERS, FULL_SESSIONS, KV_USAGE, METRICS, RUNNING, WAITING
-from study import BF16_CHECKS, CONFIGS, RESULTS, ROOT, save
+from study import BF16_CHECKS, CONFIGS, FAILOVER_BASE, RESULTS, ROOT, save
 
 
 def read_jsonl(path):
@@ -72,10 +72,12 @@ def summarize_run(path):
     deltas = {metric: None for metric in (preempt, hits, queries)}
     metrics_complete = len(batches) >= 2 and all(
         len(batch) == len(series) and {row["replica"] for row in batch} == set(series)
-        and all(set(METRICS) <= row.get("metrics", {}).keys() for row in batch)
+        and all(set(METRICS) <= row.get("metrics", {}).keys() or
+                (run.get("config") in FAILOVER_BASE and row.get("unavailable_after_kill") and
+                 run["replica_gpus"][row["replica"]] == 3) for row in batch)
         for batch in batches
     )
-    if metrics_complete:
+    if metrics_complete and all(series.values()):
         for metric in deltas:
             if all(a[metric] <= b[metric] for values in series.values()
                    for a, b in zip(values, values[1:])):
@@ -137,9 +139,26 @@ def relative(path):
 def write_run_result(path):
     row = summarize_run(path)
     result = path.with_name("result.json")
-    save(result, {**row, "path": relative(path),
-                  "turns_path": relative(path.with_name("turns.jsonl")),
-                  "metrics_path": relative(path.with_name("metrics.jsonl"))})
+    evidence = {**row, "path": relative(path),
+                "turns_path": relative(path.with_name("turns.jsonl")),
+                "metrics_path": relative(path.with_name("metrics.jsonl"))}
+    if row["run"].get("config") in FAILOVER_BASE:
+        metadata = dict(row["run"])
+        failover = metadata.pop("failover")
+        evidence["failover"] = {
+            **failover,
+            "kill_time_s": failover["kill_elapsed_s"],
+            "first_success_by_moved_session": {
+                session: {**turn, "ttft_s": turn["ttft_seconds"]}
+                for session, turn in failover["first_success_by_moved_session"].items()
+            },
+            "admissions": {
+                session: {**times, "wait_s": times["admitted"] - times["arrival"]}
+                for session, times in failover["admissions"].items()
+            },
+        }
+        evidence["run"] = metadata
+    save(result, evidence)
     return result, row
 
 
@@ -261,7 +280,7 @@ def make_summary(output=RESULTS / "summary.md"):
                     f"{run['errors']} / {run['attempted']} | {context} | [{run['status']}]({link}) · "
                     f"{result_link}[turns]({turns_link}) · [metrics]({metrics_link}) |")
     rows.extend(["", "## First observed preemption", ""])
-    for config in CONFIGS:
+    for config in (key for key in CONFIGS if key not in FAILOVER_BASE):
         if config == BF16_CHECKS:
             continue
         text = "full sweep pending."
@@ -280,6 +299,9 @@ def make_summary(output=RESULTS / "summary.md"):
     temporary = output.with_suffix(".tmp")
     temporary.write_text("\n".join(rows) + "\n")
     temporary.replace(output)
+    if output == RESULTS / "summary.md" and (RESULTS / "paper_values_failover.json").exists():
+        from summarize_failover import publish
+        publish()
     return latest
 
 

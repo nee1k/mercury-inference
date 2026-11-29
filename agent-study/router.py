@@ -33,7 +33,7 @@ class Router(ThreadingHTTPServer):
         self.replay = 0
         super().__init__(("127.0.0.1", port), Proxy)
 
-    def order(self, session):
+    def order(self, session, headers=None):
         with self.lock:
             if self.mode == "sticky":
                 if not session:
@@ -96,7 +96,7 @@ class Proxy(BaseHTTPRequestHandler):
                 return
             data = self.rfile.read(length)
         session = self.headers.get("x-session-id") if self.command == "POST" else None
-        candidates, replay = self.server.order(session)
+        candidates, replay = self.server.order(session, self.headers)
         for position, replica in enumerate(candidates):
             request = Request(replica + self.path, data=data, method=self.command,
                               headers={"Content-Type": "application/json"})
@@ -118,7 +118,10 @@ class Proxy(BaseHTTPRequestHandler):
                     self.server.move(session, candidates[0], replica, replay)
                 self.copy_response(response, replica)
             return
-        self.send_error(502, "Replica unavailable")
+        if self.server.mode == "failover":
+            self.send_bytes(502, candidates[-1], b'{"error":"Replica unavailable"}')
+        else:
+            self.send_error(502, "Replica unavailable")
 
     def send_headers(self, code, replica, content_type):
         self.send_response(code)

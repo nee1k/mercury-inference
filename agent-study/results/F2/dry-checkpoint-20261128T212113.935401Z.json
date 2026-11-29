@@ -1,0 +1,15 @@
+{
+  "config": "F2",
+  "run_id": "20261128T212113.935401Z",
+  "phase": "dry-run",
+  "ready": [
+    "results/F2/gpu2-20261128T212113.935401Z-ready.json",
+    "results/F2/gpu3-20261128T212113.935401Z-ready.json"
+  ],
+  "results": {
+    "4": "results/F2/dry-run-S4-T3-20261128T212113.935401Z/result.json"
+  },
+  "status": "complete",
+  "prelaunch": "results/F2/prelaunch-20261128T212113.935401Z.json",
+  "cleanup": "results/F2/released-20261128T212723.834301Z.json"
+}

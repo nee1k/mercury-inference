@@ -16,7 +16,7 @@ from replay import FULL_SESSIONS, replay
 from serve import FLAGS, verify_flags
 from shutdown import release
 from study import (
-    BF16_CHECKS, CONFIGS, MODEL, PORTS, RESULTS, ROOT, VERSION, available_port, base_url, gpu_snapshot,
+    BF16_CHECKS, CONFIGS, FAILOVER_BASE, MODEL, PORTS, RESULTS, ROOT, VERSION, available_port, base_url, gpu_snapshot,
     launch, managed, neighbors, request, same_process, sample_idle, save, stamp,
 )
 from summarize import (current_sweeps, make_summary, relative, sweep_onset, write_paper_values,
@@ -295,7 +295,7 @@ def run_config(config, phase, gpus, ports):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("config", choices=[name for name in CONFIGS if name != BF16_CHECKS])
+    parser.add_argument("config", choices=[name for name in CONFIGS if name != BF16_CHECKS and name not in FAILOVER_BASE])
     parser.add_argument("phase", choices=("dry-run", "full", "checks-only"))
     parser.add_argument("--gpus", nargs=2, type=int, choices=range(4), default=(2, 3))
     parser.add_argument("--ports", nargs=3, type=int)

@@ -84,3 +84,23 @@ Queueing first appeared at 16 sessions. Preemption first appeared at 32 sessions
 Transfer counters report bytes and cumulative seconds by direction. Histogram bucket bounds and sums are in bytes, and counts are operations. The per-load result files include the external hit and query deltas for each replica and the transfer series with direction labels. [C4 paper values](paper_values_c4.json)
 
 Both GPUs returned to idle. Host MemAvailable was 1,073.813 GiB before launch and 1,079.958 GiB after shutdown (+6.185 GiB relative to the prelaunch minimum of 1,073.774 GiB). [Prelaunch](C4/prelaunch-20261128T184543.363766Z.json) · [Release](C4/released-20261128T190045.348565Z.json)
+
+## H5 failover at 24 sessions
+
+| Run | Moved sessions | Failed attempts | Retries | Detect (s) | First moved p95 TTFT (s) | Survivor preemptions | Survivor peak waiting |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [F2](F2/full-S24-T8-20261128T212734.310401Z/result.json) | 12 | 12 | 12 | 0.574 | 18.032 | 2 | 11 |
+| [F2-cap](F2-cap/full-S24-T8-20261128T213752.845907Z/result.json) | 12 | 12 | 12 | 0.569 | 70.836 | 0 | 2 |
+| [F3](F3/full-S24-T8-20261129T025746.294302Z/result.json) | 12 | 12 | 12 | 0.559 | 17.564 | 0 | 9 |
+
+TTFT starts when the client sends the successful survivor request and includes router admission. Detect time ends at the first displaced dispatch. Survivor peak waiting counts requests in the GPU 2 engine.
+
+F2 moved sessions on turns 5–6 with 12,440–14,659 prompt tokens and 2,064–2,064 cached tokens. 12 of 12 exceeded 2.6 s.
+
+F2-cap moved sessions on turns 5–6 with 12,391–14,572 prompt tokens and 2,064–2,064 cached tokens. 12 of 12 exceeded 2.6 s.
+
+The 14-session cap queued up to 10 distinct displaced sessions. The longest admission wait was 65.139 s.
+
+F3 moved sessions on turns 5–6 with 12,369–14,596 prompt tokens and 2,064–2,064 cached tokens. 12 of 12 exceeded 2.6 s.
+
+The 32 s estimate represents aggregate prefill work for twelve turn-8 histories. The fixed midpoint injection reached shorter histories. Each full run sampled one load, so queueing and preemption observations apply to 24 sessions. [Paper values](paper_values_failover.json)
