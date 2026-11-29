@@ -1,0 +1,990 @@
+{
+  "c3r2_s8_queue_histogram_paths": {
+    "source": "results/C3/full-S8-T8-20261129T181304.216533Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s8_queue_mean_s": {
+    "value": 4.81025199405849e-06,
+    "display": "0.000005",
+    "source": "results/C3/full-S8-T8-20261129T181304.216533Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s8_queue_share_le_0_3": {
+    "value": 1.0,
+    "display": "100.00%",
+    "source": "results/C3/full-S8-T8-20261129T181304.216533Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s16_queue_histogram_paths": {
+    "source": "results/C3/full-S16-T8-20261129T181410.163221Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s16_queue_mean_s": {
+    "value": 0.0012357755622360855,
+    "display": "0.001236",
+    "source": "results/C3/full-S16-T8-20261129T181410.163221Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s16_queue_share_le_0_3": {
+    "value": 1.0,
+    "display": "100.00%",
+    "source": "results/C3/full-S16-T8-20261129T181410.163221Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s24_queue_histogram_paths": {
+    "source": "results/C3/full-S24-T8-20261129T181533.685503Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s24_queue_mean_s": {
+    "value": 0.027846928598592058,
+    "display": "0.027847",
+    "source": "results/C3/full-S24-T8-20261129T181533.685503Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s24_queue_share_le_0_3": {
+    "value": 0.9375,
+    "display": "93.75%",
+    "source": "results/C3/full-S24-T8-20261129T181533.685503Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s32_queue_histogram_paths": {
+    "source": "results/C3/full-S32-T8-20261129T181714.645614Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s32_queue_mean_s": {
+    "value": 0.0310511619427416,
+    "display": "0.031051",
+    "source": "results/C3/full-S32-T8-20261129T181714.645614Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s32_queue_share_le_0_3": {
+    "value": 0.96875,
+    "display": "96.88%",
+    "source": "results/C3/full-S32-T8-20261129T181714.645614Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s48_queue_histogram_paths": {
+    "source": "results/C3/full-S48-T8-20261129T181908.550347Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s48_queue_mean_s": {
+    "value": 0.06646272989504116,
+    "display": "0.066463",
+    "source": "results/C3/full-S48-T8-20261129T181908.550347Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_s48_queue_share_le_0_3": {
+    "value": 0.9348958333333334,
+    "display": "93.49%",
+    "source": "results/C3/full-S48-T8-20261129T181908.550347Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8120\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8121\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r2_weights_GiB": {
+    "value": 61.03,
+    "display": "61.03",
+    "source": "results/C3/gpu2-20261129T181046.913348Z-ready.json",
+    "json_path": "$.model_loading_gib"
+  },
+  "c3r2_kv_tokens": {
+    "value": 502224,
+    "display": "502,224",
+    "source": "results/C3/gpu2-20261129T181046.913348Z-ready.json",
+    "json_path": "$.kv_cache_tokens"
+  },
+  "c3r2_conc32k": {
+    "value": 15.33,
+    "display": "15.33",
+    "source": "results/C3/gpu2-20261129T181046.913348Z-ready.json",
+    "json_path": "$.max_concurrency"
+  },
+  "c3r2_queueing_onset_s": {
+    "value": 16,
+    "display": "16",
+    "source": "results/C3/sweep-20261129T181046.913348Z.json",
+    "json_path": "$.queueing_onset_s"
+  },
+  "c3r2_onset_s": {
+    "value": "none",
+    "display": "none",
+    "source": "results/C3/sweep-20261129T181046.913348Z.json",
+    "json_path": "$.onset_s"
+  },
+  "c3r2_s8_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S8-T8-20261129T181304.216533Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r2_s8_request_hit_pct": {
+    "value": 79.99162068148115,
+    "display": "80.0",
+    "source": "results/C3/full-S8-T8-20261129T181304.216533Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r2_s16_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S16-T8-20261129T181410.163221Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r2_s16_request_hit_pct": {
+    "value": 80.56629033070158,
+    "display": "80.6",
+    "source": "results/C3/full-S16-T8-20261129T181410.163221Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r2_s24_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S24-T8-20261129T181533.685503Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r2_s24_request_hit_pct": {
+    "value": 80.56909178205419,
+    "display": "80.6",
+    "source": "results/C3/full-S24-T8-20261129T181533.685503Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r2_s24_hit_pct": {
+    "value": 80.56909178205419,
+    "display": "80.6",
+    "source": "results/C3/full-S24-T8-20261129T181533.685503Z/result.json",
+    "json_path": "$.prefix_hit_pct"
+  },
+  "c3r2_s24_ttft_later_s": {
+    "value": 3.328271488798783,
+    "display": "3.328",
+    "source": "results/C3/full-S24-T8-20261129T181533.685503Z/result.json",
+    "json_path": "$.later_p95"
+  },
+  "c3r2_s32_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S32-T8-20261129T181714.645614Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r2_s32_request_hit_pct": {
+    "value": 80.57059948313466,
+    "display": "80.6",
+    "source": "results/C3/full-S32-T8-20261129T181714.645614Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r2_s32_ttft_later_s": {
+    "value": 3.1780813300050794,
+    "display": "3.178",
+    "source": "results/C3/full-S32-T8-20261129T181714.645614Z/result.json",
+    "json_path": "$.later_p95"
+  },
+  "c3r2_s48_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S48-T8-20261129T181908.550347Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r2_s48_request_hit_pct": {
+    "value": 80.57325001874072,
+    "display": "80.6",
+    "source": "results/C3/full-S48-T8-20261129T181908.550347Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r2_function_checks": {
+    "value": "PASS",
+    "display": "PASS",
+    "source": "results/C3/function-checks-20261129T181302.003942Z/function-checks.json",
+    "json_path": "$.status"
+  },
+  "c3r3_s8_queue_histogram_paths": {
+    "source": "results/C3/full-S8-T8-20261129T182410.832248Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s8_queue_mean_s": {
+    "value": 4.08958294428885e-06,
+    "display": "0.000004",
+    "source": "results/C3/full-S8-T8-20261129T182410.832248Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s8_queue_share_le_0_3": {
+    "value": 1.0,
+    "display": "100.00%",
+    "source": "results/C3/full-S8-T8-20261129T182410.832248Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s16_queue_histogram_paths": {
+    "source": "results/C3/full-S16-T8-20261129T182516.146085Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s16_queue_mean_s": {
+    "value": 5.3725598263554275e-06,
+    "display": "0.000005",
+    "source": "results/C3/full-S16-T8-20261129T182516.146085Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s16_queue_share_le_0_3": {
+    "value": 1.0,
+    "display": "100.00%",
+    "source": "results/C3/full-S16-T8-20261129T182516.146085Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s24_queue_histogram_paths": {
+    "source": "results/C3/full-S24-T8-20261129T182638.086526Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s24_queue_mean_s": {
+    "value": 0.002427708672864052,
+    "display": "0.002428",
+    "source": "results/C3/full-S24-T8-20261129T182638.086526Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s24_queue_share_le_0_3": {
+    "value": 1.0,
+    "display": "100.00%",
+    "source": "results/C3/full-S24-T8-20261129T182638.086526Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s32_queue_histogram_paths": {
+    "source": "results/C3/full-S32-T8-20261129T182819.243158Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s32_queue_mean_s": {
+    "value": 0.03587021175189875,
+    "display": "0.035870",
+    "source": "results/C3/full-S32-T8-20261129T182819.243158Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s32_queue_share_le_0_3": {
+    "value": 0.953125,
+    "display": "95.31%",
+    "source": "results/C3/full-S32-T8-20261129T182819.243158Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s48_queue_histogram_paths": {
+    "source": "results/C3/full-S48-T8-20261129T183010.583273Z/result.json",
+    "display": "Queue histogram fields by replica",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.8\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"2.5\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"5.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"10.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"15.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"20.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"30.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"40.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"50.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"60.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"120.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"240.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"480.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"960.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"1920.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"7680.0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"+Inf\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s48_queue_mean_s": {
+    "value": 0.18478940994342943,
+    "display": "0.184789",
+    "source": "results/C3/full-S48-T8-20261129T183010.583273Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_sum{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_s48_queue_share_le_0_3": {
+    "value": 0.8255208333333334,
+    "display": "82.55%",
+    "source": "results/C3/full-S48-T8-20261129T183010.583273Z/result.json",
+    "json_paths": [
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8123\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_bucket{engine=\\\"0\\\",le=\\\"0.3\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]",
+      "$.histogram_deltas[\"http://localhost:8124\"][\"vllm:request_queue_time_seconds_count{engine=\\\"0\\\",model_name=\\\"Qwen/Qwen3-32B\\\"}\"]"
+    ]
+  },
+  "c3r3_weights_GiB": {
+    "value": 61.03,
+    "display": "61.03",
+    "source": "results/C3/gpu2-20261129T182149.703497Z-ready.json",
+    "json_path": "$.model_loading_gib"
+  },
+  "c3r3_kv_tokens": {
+    "value": 502224,
+    "display": "502,224",
+    "source": "results/C3/gpu2-20261129T182149.703497Z-ready.json",
+    "json_path": "$.kv_cache_tokens"
+  },
+  "c3r3_conc32k": {
+    "value": 15.33,
+    "display": "15.33",
+    "source": "results/C3/gpu2-20261129T182149.703497Z-ready.json",
+    "json_path": "$.max_concurrency"
+  },
+  "c3r3_queueing_onset_s": {
+    "value": 24,
+    "display": "24",
+    "source": "results/C3/sweep-20261129T182149.703497Z.json",
+    "json_path": "$.queueing_onset_s"
+  },
+  "c3r3_onset_s": {
+    "value": "none",
+    "display": "none",
+    "source": "results/C3/sweep-20261129T182149.703497Z.json",
+    "json_path": "$.onset_s"
+  },
+  "c3r3_s8_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S8-T8-20261129T182410.832248Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r3_s8_request_hit_pct": {
+    "value": 80.00220829767852,
+    "display": "80.0",
+    "source": "results/C3/full-S8-T8-20261129T182410.832248Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r3_s16_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S16-T8-20261129T182516.146085Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r3_s16_request_hit_pct": {
+    "value": 80.55909652164141,
+    "display": "80.6",
+    "source": "results/C3/full-S16-T8-20261129T182516.146085Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r3_s24_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S24-T8-20261129T182638.086526Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r3_s24_request_hit_pct": {
+    "value": 80.58018559304072,
+    "display": "80.6",
+    "source": "results/C3/full-S24-T8-20261129T182638.086526Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r3_s24_hit_pct": {
+    "value": 80.58018559304072,
+    "display": "80.6",
+    "source": "results/C3/full-S24-T8-20261129T182638.086526Z/result.json",
+    "json_path": "$.prefix_hit_pct"
+  },
+  "c3r3_s24_ttft_later_s": {
+    "value": 2.607389602949844,
+    "display": "2.607",
+    "source": "results/C3/full-S24-T8-20261129T182638.086526Z/result.json",
+    "json_path": "$.later_p95"
+  },
+  "c3r3_s32_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S32-T8-20261129T182819.243158Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r3_s32_request_hit_pct": {
+    "value": 80.56112417661501,
+    "display": "80.6",
+    "source": "results/C3/full-S32-T8-20261129T182819.243158Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r3_s32_ttft_later_s": {
+    "value": 3.3900796997826546,
+    "display": "3.390",
+    "source": "results/C3/full-S32-T8-20261129T182819.243158Z/result.json",
+    "json_path": "$.later_p95"
+  },
+  "c3r3_s48_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C3/full-S48-T8-20261129T183010.583273Z/result.json",
+    "json_path": "$.preemptions"
+  },
+  "c3r3_s48_request_hit_pct": {
+    "value": 80.5667376191579,
+    "display": "80.6",
+    "source": "results/C3/full-S48-T8-20261129T183010.583273Z/result.json",
+    "json_path": "$.request_hit_pct"
+  },
+  "c3r3_function_checks": {
+    "value": "PASS",
+    "display": "PASS",
+    "source": "results/C3/function-checks-20261129T182408.619763Z/function-checks.json",
+    "json_path": "$.status"
+  }
+}

@@ -39,14 +39,18 @@ def queue_stats(row, size):
 
 def main():
     paper = {}
+    reasons = {}
+    waits = ["| Sweep | Sessions | Peak capacity | Peak deferred |", "|---|---:|---:|---:|"]
     prompt_checks = []
-    table = ["| Sweep | Onset | Preemptions 32 | Preemptions 48 | Peak KV 24 | Peak KV 32 | Later p95 TTFT 32 (s) | Later p95 TTFT 48 (s) |",
-             "|---|---:|---:|---:|---:|---:|---:|---:|"]
+    table = ["| Sweep | Onset | Preemptions 32 | Preemptions 48 | Peak KV 24 | Peak KV 32 | Peak KV 48 | Later p95 TTFT 32 (s) | Later p95 TTFT 48 (s) |",
+             "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     queues = ["| Sweep | Sessions | Mean queue (s) | Share at or under 0.3 s |", "|---|---:|---:|---:|"]
     fields = dict(weights_GiB="model_loading_gib", kv_tokens="kv_cache_tokens", conc32k="max_concurrency",
                   function_checks="status", ttft_later_s="later_p95", hit_pct="prefix_hit_pct")
-    for cfg in ("C2", "C4"):
+    for cfg in ("C2", "C4", "C3"):
         manifests = sorted((RESULTS / cfg).glob("sweep-*.json"))
+        if cfg == "C3":
+            manifests = [p for p in manifests if p.name >= "sweep-20261128T181103.552840Z.json"]
         assert len(manifests) == 3
         template = read(RESULTS / ("paper_values_" + cfg.lower() + ".json"))
         baseline = {}
@@ -74,12 +78,22 @@ def main():
                 assert row["run"]["seed"] == seeds[size]
                 original_path = ROOT / read(manifests[0])["results"][n]
                 assert read(original_path).keys() <= row.keys()
+                peaks = {}
+                metrics_path = path.with_name("metrics.jsonl")
                 with path.with_name("metrics.jsonl").open() as samples:
-                    for line in samples:
-                        for replica in json.loads(line):
+                    for line_no, line in enumerate(samples, 1):
+                        for slot, replica in enumerate(json.loads(line)):
                             gauges = replica["metrics"]
                             for reason in ("capacity", "deferred"):
-                                assert any("waiting_by_reason" in key and f'reason="{reason}"' in key for key in gauges)
+                                key, = [k for k in gauges if "waiting_by_reason" in k and f'reason="{reason}"' in k]
+                                value = gauges[key]
+                                if reason not in peaks or value > peaks[reason]["value"]:
+                                    peaks[reason] = dict(value=value, display=format(value, "g"),
+                                        source=str(metrics_path.relative_to(ROOT)), line=line_no,
+                                        json_path=f"$[{slot}].metrics[{json.dumps(key)}]")
+                for reason, entry in peaks.items():
+                    reasons[f"{prefix}s{size}_peak_waiting_{reason}"] = entry
+                waits.append(f"| {label} | {size} | {peaks['capacity']['display']} | {peaks['deferred']['display']} |")
                 actual = prompts(path)
                 assert len(actual) == size * 8
                 assert actual.keys() == baseline[size].keys()
@@ -95,7 +109,7 @@ def main():
                     assert len(operands) == 4
                     paper[f"{prefix}s{size}_{key}"] = dict(value=value, display=display, source=source, json_paths=operands)
                 queues.append(f"| {label} | {size} | {mean:.6f} | {share:.2%} |")
-            table.append(f"| {label} | {sweep['onset_s']} | {rows[32]['preemptions']} | {rows[48]['preemptions']} | {rows[24]['peak_kv']:.2%} | {rows[32]['peak_kv']:.2%} | {rows[32]['later_p95']:.3f} | {rows[48]['later_p95']:.3f} |")
+            table.append(f"| {label} | {sweep['onset_s']} | {rows[32]['preemptions']} | {rows[48]['preemptions']} | {rows[24]['peak_kv']:.2%} | {rows[32]['peak_kv']:.2%} | {rows[48]['peak_kv']:.2%} | {rows[32]['later_p95']:.3f} | {rows[48]['later_p95']:.3f} |")
             if index == 1:
                 continue
             for key, original in template.items():
@@ -114,13 +128,22 @@ def main():
                 value = read(ROOT / source)[field]
                 spec = ".3f" if field == "later_p95" else ".1f" if field.endswith("_pct") else "," if field in ("kv_cache_tokens", "external_hit_tokens", "external_query_tokens") else ""
                 paper[prefix + suffix] = dict(value=value, display=format(value,spec), source=source,json_path="$."+field)
-    (RESULTS / "paper_values_repeats.json").write_text(json.dumps(paper, indent=2) + "\n")
-    heading = "\n## C2 and C4 repeat sweeps\n"
+    assert {k: v for k, v in paper.items() if not k.startswith("c3")} == read(RESULTS / "paper_values_repeats.json")
+    for filename, data in (("paper_values_c3_repeats.json", {k: v for k, v in paper.items() if k.startswith("c3")}),
+                           ("paper_values_wait_reasons.json", reasons)):
+        (RESULTS / filename).write_text(json.dumps(data, indent=2) + "\n")
+    heading = "\n## C2, C3 and C4 repeat sweeps\n"
     summary = RESULTS / "summary.md"
-    summary.write_text(summary.read_text().split(heading)[0] + heading + "\n" + "\n".join(table) + "\n\n" + "\n".join(queues) +
+    summary.write_text(summary.read_text().split("\n## C2 and C4 repeat sweeps\n")[0].split(heading)[0] + heading + "\n" + "\n".join(table) + "\n\n" + "\n".join(queues) +
                        "\n\nvLLM 0.21.0 records queue time when a request finishes, from its first QUEUED event to its first SCHEDULED event. This excludes waits after a preemption.\n\n"
                        + "| Sweep | Sessions | Turn 1 mismatches | Later-turn mismatches | Largest absolute token difference |\n"
-                       + "|---|---:|---:|---:|---:|\n" + "\n".join(prompt_checks) + "\n")
+                       + "|---|---:|---:|---:|---:|\n" + "\n".join(prompt_checks) +
+                       "\n\n### Waiting requests by reason\n\n"
+                       "In vLLM 0.21.0, capacity counts requests in the scheduler waiting queue "
+                       "(`vllm/v1/core/sched/scheduler.py:1889`, `vllm/v1/metrics/loggers.py:1075`). "
+                       "Deferred counts requests in the skipped waiting queue "
+                       "(`vllm/v1/core/sched/scheduler.py:1890`, `vllm/v1/metrics/loggers.py:1078`). "
+                       "Each peak is the largest sample on either replica.\n\n" + "\n".join(waits) + "\n")
 
 
 if __name__ == "__main__":

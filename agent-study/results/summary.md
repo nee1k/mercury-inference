@@ -105,16 +105,19 @@ F3 moved sessions on turns 5–6 with 12,369–14,596 prompt tokens and 2,064–
 
 The 32 s estimate represents aggregate prefill work for twelve turn-8 histories. The fixed midpoint injection reached shorter histories. Each full run sampled one load, so queueing and preemption observations apply to 24 sessions. [Paper values](paper_values_failover.json)
 
-## C2 and C4 repeat sweeps
+## C2, C3 and C4 repeat sweeps
 
-| Sweep | Onset | Preemptions 32 | Preemptions 48 | Peak KV 24 | Peak KV 32 | Later p95 TTFT 32 (s) | Later p95 TTFT 48 (s) |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| C2r1 | 48 | 0 | 4 | 78.79% | 99.88% | 9.023 | 35.661 |
-| C2r2 | 32 | 2 | 1 | 85.06% | 99.98% | 10.011 | 32.887 |
-| C2r3 | 32 | 1 | 2 | 85.78% | 99.92% | 5.388 | 35.774 |
-| C4r1 | 32 | 3 | 7 | 85.47% | 99.99% | 3.725 | 14.847 |
-| C4r2 | 48 | 0 | 3 | 85.70% | 99.89% | 4.323 | 14.841 |
-| C4r3 | 32 | 5 | 4 | 85.61% | 100.00% | 4.504 | 16.566 |
+| Sweep | Onset | Preemptions 32 | Preemptions 48 | Peak KV 24 | Peak KV 32 | Peak KV 48 | Later p95 TTFT 32 (s) | Later p95 TTFT 48 (s) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C2r1 | 48 | 0 | 4 | 78.79% | 99.88% | 99.98% | 9.023 | 35.661 |
+| C2r2 | 32 | 2 | 1 | 85.06% | 99.98% | 99.92% | 10.011 | 32.887 |
+| C2r3 | 32 | 1 | 2 | 85.78% | 99.92% | 99.94% | 5.388 | 35.774 |
+| C4r1 | 32 | 3 | 7 | 85.47% | 99.99% | 99.94% | 3.725 | 14.847 |
+| C4r2 | 48 | 0 | 3 | 85.70% | 99.89% | 99.99% | 4.323 | 14.841 |
+| C4r3 | 32 | 5 | 4 | 85.61% | 100.00% | 99.97% | 4.504 | 16.566 |
+| C3r1 | none | 0 | 0 | 42.69% | 57.04% | 85.22% | 4.015 | 4.399 |
+| C3r2 | none | 0 | 0 | 42.99% | 53.41% | 84.60% | 3.178 | 3.215 |
+| C3r3 | none | 0 | 0 | 39.16% | 57.19% | 85.13% | 3.390 | 4.565 |
 
 | Sweep | Sessions | Mean queue (s) | Share at or under 0.3 s |
 |---|---:|---:|---:|
@@ -148,6 +151,21 @@ The 32 s estimate represents aggregate prefill work for twelve turn-8 histories.
 | C4r3 | 24 | 0.010444 | 98.44% |
 | C4r3 | 32 | 0.361832 | 87.50% |
 | C4r3 | 48 | 3.022932 | 50.00% |
+| C3r1 | 8 | unavailable | unavailable |
+| C3r1 | 16 | unavailable | unavailable |
+| C3r1 | 24 | unavailable | unavailable |
+| C3r1 | 32 | unavailable | unavailable |
+| C3r1 | 48 | unavailable | unavailable |
+| C3r2 | 8 | 0.000005 | 100.00% |
+| C3r2 | 16 | 0.001236 | 100.00% |
+| C3r2 | 24 | 0.027847 | 93.75% |
+| C3r2 | 32 | 0.031051 | 96.88% |
+| C3r2 | 48 | 0.066463 | 93.49% |
+| C3r3 | 8 | 0.000004 | 100.00% |
+| C3r3 | 16 | 0.000005 | 100.00% |
+| C3r3 | 24 | 0.002428 | 100.00% |
+| C3r3 | 32 | 0.035870 | 95.31% |
+| C3r3 | 48 | 0.184789 | 82.55% |
 
 vLLM 0.21.0 records queue time when a request finishes, from its first QUEUED event to its first SCHEDULED event. This excludes waits after a preemption.
 
@@ -173,3 +191,50 @@ vLLM 0.21.0 records queue time when a request finishes, from its first QUEUED ev
 | C4r3 | 24 | 0 | 93 of 168 | 315 |
 | C4r3 | 32 | 0 | 67 of 224 | 71 |
 | C4r3 | 48 | 0 | 191 of 336 | 420 |
+| C3r2 | 8 | 0 | 33 of 56 | 145 |
+| C3r2 | 16 | 0 | 48 of 112 | 209 |
+| C3r2 | 24 | 0 | 117 of 168 | 259 |
+| C3r2 | 32 | 0 | 87 of 224 | 329 |
+| C3r2 | 48 | 0 | 203 of 336 | 387 |
+| C3r3 | 8 | 0 | 40 of 56 | 169 |
+| C3r3 | 16 | 0 | 48 of 112 | 209 |
+| C3r3 | 24 | 0 | 130 of 168 | 465 |
+| C3r3 | 32 | 0 | 84 of 224 | 124 |
+| C3r3 | 48 | 0 | 241 of 336 | 426 |
+
+### Waiting requests by reason
+
+In vLLM 0.21.0, capacity counts requests in the scheduler waiting queue (`vllm/v1/core/sched/scheduler.py:1889`, `vllm/v1/metrics/loggers.py:1075`). Deferred counts requests in the skipped waiting queue (`vllm/v1/core/sched/scheduler.py:1890`, `vllm/v1/metrics/loggers.py:1078`). Each peak is the largest sample on either replica.
+
+| Sweep | Sessions | Peak capacity | Peak deferred |
+|---|---:|---:|---:|
+| C2r2 | 8 | 0 | 0 |
+| C2r2 | 16 | 1 | 0 |
+| C2r2 | 24 | 3 | 0 |
+| C2r2 | 32 | 7 | 0 |
+| C2r2 | 48 | 11 | 0 |
+| C2r3 | 8 | 0 | 0 |
+| C2r3 | 16 | 1 | 0 |
+| C2r3 | 24 | 4 | 0 |
+| C2r3 | 32 | 7 | 0 |
+| C2r3 | 48 | 11 | 0 |
+| C4r2 | 8 | 0 | 0 |
+| C4r2 | 16 | 3 | 0 |
+| C4r2 | 24 | 2 | 0 |
+| C4r2 | 32 | 7 | 3 |
+| C4r2 | 48 | 11 | 6 |
+| C4r3 | 8 | 0 | 0 |
+| C4r3 | 16 | 1 | 0 |
+| C4r3 | 24 | 3 | 0 |
+| C4r3 | 32 | 6 | 5 |
+| C4r3 | 48 | 14 | 9 |
+| C3r2 | 8 | 0 | 0 |
+| C3r2 | 16 | 1 | 0 |
+| C3r2 | 24 | 3 | 0 |
+| C3r2 | 32 | 7 | 0 |
+| C3r2 | 48 | 15 | 0 |
+| C3r3 | 8 | 0 | 0 |
+| C3r3 | 16 | 0 | 0 |
+| C3r3 | 24 | 2 | 0 |
+| C3r3 | 32 | 5 | 0 |
+| C3r3 | 48 | 15 | 0 |
