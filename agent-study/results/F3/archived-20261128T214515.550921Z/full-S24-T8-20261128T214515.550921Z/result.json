@@ -1,0 +1,1388 @@
+{
+  "run": {
+    "config": "F3",
+    "phase": "full",
+    "sessions": 24,
+    "turns": 8,
+    "run_id": "20261128T214515.550921Z",
+    "model": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "vllm_version": "0.21.0",
+    "seed": 0,
+    "calibration": {
+      "system": {
+        "words": 1998,
+        "sample_tokens": 2048,
+        "target_tokens": 2048
+      },
+      "task": {
+        "words": 1006,
+        "sample_tokens": 1024,
+        "target_tokens": 1024
+      },
+      "tool": {
+        "words": 2021,
+        "sample_tokens": 2048,
+        "target_tokens": 2048
+      }
+    },
+    "router_mode": "sticky",
+    "replicas": [
+      "http://localhost:8121",
+      "http://localhost:8123"
+    ],
+    "replica_gpus": {
+      "http://localhost:8121": 2,
+      "http://localhost:8123": 3
+    },
+    "routing": {
+      "distinct_sessions_served": {
+        "http://localhost:8121": 24,
+        "http://localhost:8123": 12
+      },
+      "final_sticky_assignments": {
+        "http://localhost:8121": [
+          "s24-00",
+          "s24-01",
+          "s24-02",
+          "s24-03",
+          "s24-04",
+          "s24-05",
+          "s24-06",
+          "s24-07",
+          "s24-08",
+          "s24-09",
+          "s24-10",
+          "s24-11",
+          "s24-12",
+          "s24-13",
+          "s24-14",
+          "s24-15",
+          "s24-16",
+          "s24-17",
+          "s24-18",
+          "s24-19",
+          "s24-20",
+          "s24-21",
+          "s24-22",
+          "s24-23"
+        ],
+        "http://localhost:8123": []
+      },
+      "assigned_sessions": {
+        "http://localhost:8121": 24,
+        "http://localhost:8123": 0
+      }
+    },
+    "errors": 0,
+    "attempted": 192,
+    "elapsed_seconds": 147.90661220718175,
+    "status": "complete",
+    "failover": {
+      "first_success_by_moved_session": {
+        "s24-13": {
+          "turn": 5,
+          "prompt_tokens": 12443,
+          "cached_tokens": 2064,
+          "ttft_seconds": 4.576784637756646,
+          "original_turn_to_token_s": 13.784031621180475,
+          "dispatch_to_token_s": 3.9958822121843696
+        },
+        "s24-08": {
+          "turn": 5,
+          "prompt_tokens": 12527,
+          "cached_tokens": 2064,
+          "ttft_seconds": 5.721795802004635,
+          "original_turn_to_token_s": 10.052839810028672,
+          "dispatch_to_token_s": 5.142507806420326
+        },
+        "s24-22": {
+          "turn": 5,
+          "prompt_tokens": 12471,
+          "cached_tokens": 2064,
+          "ttft_seconds": 6.817262205295265,
+          "original_turn_to_token_s": 14.702418721280992,
+          "dispatch_to_token_s": 6.229572552256286
+        },
+        "s24-15": {
+          "turn": 5,
+          "prompt_tokens": 12531,
+          "cached_tokens": 2064,
+          "ttft_seconds": 9.0033377148211,
+          "original_turn_to_token_s": 13.272275649942458,
+          "dispatch_to_token_s": 8.42261786852032
+        },
+        "s24-03": {
+          "turn": 5,
+          "prompt_tokens": 12495,
+          "cached_tokens": 2064,
+          "ttft_seconds": 10.168410895392299,
+          "original_turn_to_token_s": 16.83614568132907,
+          "dispatch_to_token_s": 9.587558993138373
+        },
+        "s24-05": {
+          "turn": 5,
+          "prompt_tokens": 12531,
+          "cached_tokens": 2064,
+          "ttft_seconds": 11.219705363735557,
+          "original_turn_to_token_s": 15.51944593526423,
+          "dispatch_to_token_s": 10.636454510502517
+        },
+        "s24-23": {
+          "turn": 5,
+          "prompt_tokens": 12521,
+          "cached_tokens": 2064,
+          "ttft_seconds": 12.360509660094976,
+          "original_turn_to_token_s": 17.68497432768345,
+          "dispatch_to_token_s": 11.775475847534835
+        },
+        "s24-21": {
+          "turn": 5,
+          "prompt_tokens": 12514,
+          "cached_tokens": 2064,
+          "ttft_seconds": 14.532895404845476,
+          "original_turn_to_token_s": 20.37343453615904,
+          "dispatch_to_token_s": 13.95373295340687
+        },
+        "s24-00": {
+          "turn": 5,
+          "prompt_tokens": 12516,
+          "cached_tokens": 2064,
+          "ttft_seconds": 15.639967958442867,
+          "original_turn_to_token_s": 21.00173434242606,
+          "dispatch_to_token_s": 15.05966170411557
+        },
+        "s24-11": {
+          "turn": 5,
+          "prompt_tokens": 12475,
+          "cached_tokens": 2064,
+          "ttft_seconds": 16.76746896188706,
+          "original_turn_to_token_s": 24.689607140608132,
+          "dispatch_to_token_s": 16.18578701186925
+        },
+        "s24-06": {
+          "turn": 5,
+          "prompt_tokens": 12531,
+          "cached_tokens": 2064,
+          "ttft_seconds": 18.003273992799222,
+          "original_turn_to_token_s": 22.272468948736787,
+          "dispatch_to_token_s": 17.422353640198708
+        },
+        "s24-20": {
+          "turn": 6,
+          "prompt_tokens": 14661,
+          "cached_tokens": 2064,
+          "ttft_seconds": 2.4200150398537517,
+          "original_turn_to_token_s": 3.084247005172074,
+          "dispatch_to_token_s": 1.8340565795078874
+        }
+      },
+      "moved_sessions": 12,
+      "failed_requests": 12,
+      "retried_requests": 12,
+      "first_moved_dispatch_monotonic": 5707069.616534312,
+      "detect_time_s": 0.5993518866598606,
+      "failed_probe_monotonic": 5707069.616462767,
+      "probe_delay_s": 0.5992803415283561,
+      "first_moved_ttft_p50_s": 10.694058129563928,
+      "first_moved_ttft_p95_s": 17.323581225797533,
+      "first_moved_ttft_max_s": 18.003273992799222,
+      "survivor_preemptions": 0,
+      "survivor_baseline": {
+        "replica": "http://localhost:8121",
+        "timestamp": "20261128T214945.541982Z",
+        "vllm_version": "0.21.0",
+        "metrics": {
+          "vllm:num_preemptions_total": 0.0,
+          "vllm:prefix_cache_hits_total": 339920.0,
+          "vllm:prefix_cache_queries_total": 468125.0,
+          "vllm:kv_cache_usage_perc": 0.2566585956416465,
+          "vllm:num_requests_waiting": 0.0,
+          "vllm:num_requests_running": 12.0,
+          "vllm:external_prefix_cache_hits_total": 0.0,
+          "vllm:external_prefix_cache_queries_total": 0.0
+        },
+        "monotonic": 5707068.584292187,
+        "elapsed_seconds": 50.017646548338234
+      },
+      "survivor_first_post_sample": {
+        "replica": "http://localhost:8121",
+        "timestamp": "20261128T214946.544377Z",
+        "vllm_version": "0.21.0",
+        "metrics": {
+          "vllm:num_preemptions_total": 0.0,
+          "vllm:prefix_cache_hits_total": 339920.0,
+          "vllm:prefix_cache_queries_total": 468125.0,
+          "vllm:kv_cache_usage_perc": 0.25751879699248126,
+          "vllm:num_requests_waiting": 0.0,
+          "vllm:num_requests_running": 12.0,
+          "vllm:external_prefix_cache_hits_total": 0.0,
+          "vllm:external_prefix_cache_queries_total": 0.0
+        },
+        "monotonic": 5707069.60217032,
+        "elapsed_seconds": 51.03552477154881
+      },
+      "victim_last_sample": {
+        "replica": "http://localhost:8123",
+        "timestamp": "20261128T214945.559555Z",
+        "vllm_version": "0.21.0",
+        "metrics": {
+          "vllm:num_preemptions_total": 0.0,
+          "vllm:prefix_cache_hits_total": 351600.0,
+          "vllm:prefix_cache_queries_total": 481825.0,
+          "vllm:kv_cache_usage_perc": 0.260226838282146,
+          "vllm:num_requests_waiting": 0.0,
+          "vllm:num_requests_running": 12.0,
+          "vllm:external_prefix_cache_hits_total": 0.0,
+          "vllm:external_prefix_cache_queries_total": 0.0
+        },
+        "monotonic": 5707068.639482072,
+        "elapsed_seconds": 50.072836433537304
+      },
+      "survivor_peak_kv": 0.8154071619727284,
+      "survivor_peak_waiting": 10,
+      "resident_later_p95_s": 3.786047300323844,
+      "router_queue_peak": 0,
+      "router_peak_held": 24,
+      "admissions": {},
+      "router_longest_wait_s": 0,
+      "replay_start_monotonic": 5707018.566645758,
+      "kill_monotonic": 5707069.017182426,
+      "kill_elapsed_s": 50.450536667369306,
+      "target_elapsed_s": 50.44882232742384,
+      "timing_source": "results/C2/full-S24-T8-20261127T073708.471166Z/result.json",
+      "probes": [
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707018.57476045,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707018.590920211,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707019.570909329,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707019.57475385,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707020.575926416,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707020.580010071,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707021.570622354,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707021.574506453,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707022.573634222,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707022.579688284,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707023.583765509,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707023.592612735,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707024.574812946,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707024.597650792,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707025.578909159,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707025.605434985,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707026.574556726,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707026.596759262,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707027.582850342,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707027.603857148,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707028.584189353,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707028.605072205,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707029.573641239,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707029.599499075,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707030.581454153,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707030.613664853,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707031.575342125,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707031.584758193,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707032.576227285,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707032.592236703,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707033.579793994,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707033.602937722,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707034.571098441,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707034.585152144,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707035.570710005,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707035.574606724,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707036.585006167,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707036.592903026,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707037.571940545,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707037.575992293,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707038.574858594,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707038.597854484,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707039.586903363,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707039.615893706,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707040.580183365,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707040.584069367,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707041.575149993,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707041.588469289,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707042.570382285,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707042.573931569,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707043.573464877,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707043.577711774,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707044.581034101,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707044.585383579,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707045.582906091,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707045.5882757,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707046.583777861,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707046.598870302,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707047.57117173,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707047.574969792,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707048.590486721,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707048.622769277,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707049.579734924,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707049.61294207,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707050.578794281,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707050.592211162,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707051.584953368,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707051.60849832,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707052.57589598,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707052.604664404,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707053.587424704,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707053.624632932,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707054.602682299,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707054.614150865,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707055.570454753,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707055.574198575,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707056.58664626,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707056.610625395,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707057.58953839,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707057.596606523,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707058.57154883,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707058.589154021,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707059.570310797,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707059.574135619,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707060.570938956,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707060.574531173,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707061.579270438,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707061.602284084,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707062.570704097,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707062.574770146,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707063.58549447,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707063.617325548,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707064.581491023,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707064.602596434,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707065.587592684,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707065.612228722,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707066.582572713,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707066.615785166,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707067.573762531,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707067.577843061,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707068.60143999,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707068.635221445,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707069.60222463,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8123",
+          "monotonic": 5707069.616457529,
+          "ok": false
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707070.571337449,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707071.573769037,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707072.587684856,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707073.581860434,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707074.571018684,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707075.582042872,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707076.577810026,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707077.616652793,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707078.589385349,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707079.586372699,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707080.588584862,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707081.591788464,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707082.589625852,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707083.582458972,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707084.604158122,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707085.596970612,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707086.573085725,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707087.598262122,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707088.586612928,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707089.602700581,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707090.582128398,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707091.625945665,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707092.602662761,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707093.591218031,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707094.615580527,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707095.57683191,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707096.598638962,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707097.598560438,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707098.585591362,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707099.570817845,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707100.570432797,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707101.571266383,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707102.589285658,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707103.612059663,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707104.571960025,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707105.580661608,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707106.595598731,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707107.600955874,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707108.594913211,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707109.598563867,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707110.600987536,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707111.581687288,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707112.616982548,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707113.59035323,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707114.573778537,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707115.575786501,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707116.575111734,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707117.631661276,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707118.577076086,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707119.592294125,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707120.588069303,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707121.632175165,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707122.598216828,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707123.570778804,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707124.570185578,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707125.649975632,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707126.571224119,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707127.573268027,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707128.599225243,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707129.583434831,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707130.598300899,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707131.582807055,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707132.570582832,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707133.62121252,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707134.608418664,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707135.572384024,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707136.581563995,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707137.596824847,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707138.604044627,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707139.581761333,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707140.575863304,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707141.590692567,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707142.571654558,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707143.581542427,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707144.61223342,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707145.575040416,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707146.609052495,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707147.573937156,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707148.570793845,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707149.583028688,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707150.582146004,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707151.57952093,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707152.609673346,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707153.570934493,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707154.582442781,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707155.573010661,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707156.602415315,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707157.580478496,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707158.58009903,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707159.57569047,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707160.588476683,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707161.587219117,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707162.580591772,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707163.584066762,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707164.573593324,
+          "ok": true
+        },
+        {
+          "replica": "http://localhost:8121",
+          "monotonic": 5707165.614268893,
+          "ok": true
+        }
+      ],
+      "victim_process": {
+        "pid": 489670,
+        "ppid": 488839,
+        "start_ticks": 570682213,
+        "uid": 16448,
+        "state": "R",
+        "boot_id": "826351a2-b064-47e5-b0ff-336ab44b5862",
+        "config": "F3",
+        "gpu": 3,
+        "port": 8123,
+        "run_id": "20261128T214515.550921Z",
+        "base_url": "http://localhost:8123",
+        "gpu_uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "idle_used_mib": 0.0,
+        "model": "Qwen/Qwen3-32B",
+        "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+        "vllm_version": "0.21.0",
+        "name": "gpu3",
+        "log": "results/F3/gpu3-20261128T214515.550921Z.log",
+        "started_at": "20261128T214539.110689Z"
+      },
+      "victim_children": [
+        {
+          "pid": 494506,
+          "ppid": 489670,
+          "start_ticks": 570686970,
+          "uid": 16448,
+          "state": "S",
+          "boot_id": "826351a2-b064-47e5-b0ff-336ab44b5862"
+        },
+        {
+          "pid": 494507,
+          "ppid": 489670,
+          "start_ticks": 570686972,
+          "uid": 16448,
+          "state": "S",
+          "boot_id": "826351a2-b064-47e5-b0ff-336ab44b5862"
+        },
+        {
+          "pid": 498543,
+          "ppid": 494507,
+          "start_ticks": 570689960,
+          "uid": 16448,
+          "state": "S",
+          "boot_id": "826351a2-b064-47e5-b0ff-336ab44b5862"
+        }
+      ],
+      "original_assignments": {
+        "s24-12": "http://localhost:8121",
+        "s24-06": "http://localhost:8123",
+        "s24-18": "http://localhost:8121",
+        "s24-23": "http://localhost:8123",
+        "s24-16": "http://localhost:8121",
+        "s24-13": "http://localhost:8123",
+        "s24-01": "http://localhost:8121",
+        "s24-03": "http://localhost:8123",
+        "s24-10": "http://localhost:8121",
+        "s24-08": "http://localhost:8123",
+        "s24-17": "http://localhost:8121",
+        "s24-15": "http://localhost:8123",
+        "s24-04": "http://localhost:8121",
+        "s24-21": "http://localhost:8123",
+        "s24-09": "http://localhost:8121",
+        "s24-05": "http://localhost:8123",
+        "s24-02": "http://localhost:8121",
+        "s24-11": "http://localhost:8123",
+        "s24-14": "http://localhost:8121",
+        "s24-00": "http://localhost:8123",
+        "s24-07": "http://localhost:8121",
+        "s24-22": "http://localhost:8123",
+        "s24-19": "http://localhost:8121",
+        "s24-20": "http://localhost:8123"
+      }
+    }
+  },
+  "path": "results/F3/full-S24-T8-20261128T214515.550921Z/run.json",
+  "first_p50": 1.4744932623580098,
+  "first_p95": 1.7305632601492107,
+  "later_p50": 1.322315870784223,
+  "later_p95": 6.433848964143551,
+  "e2e_p95": 38.60487465136684,
+  "valid": true,
+  "counter_increases": {
+    "vllm:num_preemptions_total": 0,
+    "vllm:prefix_cache_hits_total": 1773136,
+    "vllm:prefix_cache_queries_total": 2327393
+  },
+  "preemptions": 0,
+  "request_hit_pct": 75.82500182743749,
+  "prefix_hit_pct": 76.18550025715467,
+  "prefix_hit_rate": 0.7618550025715468,
+  "peak_kv": 0.8154071619727284,
+  "peak_waiting": 10.0,
+  "peak_running": {
+    "http://localhost:8121": 24.0,
+    "http://localhost:8123": 12.0
+  },
+  "context_max": 19911,
+  "context_min": 19544,
+  "by_turn": {
+    "1": {
+      "http://localhost:8123": 12,
+      "http://localhost:8121": 12
+    },
+    "2": {
+      "http://localhost:8123": 12,
+      "http://localhost:8121": 12
+    },
+    "3": {
+      "http://localhost:8123": 12,
+      "http://localhost:8121": 12
+    },
+    "4": {
+      "http://localhost:8123": 12,
+      "http://localhost:8121": 12
+    },
+    "5": {
+      "http://localhost:8123": 1,
+      "http://localhost:8121": 23
+    },
+    "6": {
+      "http://localhost:8121": 24
+    },
+    "7": {
+      "http://localhost:8121": 24
+    },
+    "8": {
+      "http://localhost:8121": 24
+    }
+  },
+  "turns_path": "results/F3/full-S24-T8-20261128T214515.550921Z/turns.jsonl",
+  "metrics_path": "results/F3/full-S24-T8-20261128T214515.550921Z/metrics.jsonl"
+}
