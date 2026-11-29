@@ -1,0 +1,254 @@
+{
+  "histogram_deltas": {
+    "http://localhost:8120": {
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1.0\",model_name=\"Qwen/Qwen3-32B\"}": 3.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8.0\",model_name=\"Qwen/Qwen3-32B\"}": 291.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16.0\",model_name=\"Qwen/Qwen3-32B\"}": 963.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"32.0\",model_name=\"Qwen/Qwen3-32B\"}": 2896.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"64.0\",model_name=\"Qwen/Qwen3-32B\"}": 2896.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"128.0\",model_name=\"Qwen/Qwen3-32B\"}": 2896.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"256.0\",model_name=\"Qwen/Qwen3-32B\"}": 2896.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"512.0\",model_name=\"Qwen/Qwen3-32B\"}": 2896.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1024.0\",model_name=\"Qwen/Qwen3-32B\"}": 2896.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"2048.0\",model_name=\"Qwen/Qwen3-32B\"}": 2896.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"4096.0\",model_name=\"Qwen/Qwen3-32B\"}": 2898.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8192.0\",model_name=\"Qwen/Qwen3-32B\"}": 2913.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16384.0\",model_name=\"Qwen/Qwen3-32B\"}": 2959.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\"}": 3027.0,
+      "vllm:iteration_tokens_total_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 3027.0,
+      "vllm:iteration_tokens_total_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 2234742.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.3\",model_name=\"Qwen/Qwen3-32B\"}": 114.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.5\",model_name=\"Qwen/Qwen3-32B\"}": 117.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.8\",model_name=\"Qwen/Qwen3-32B\"}": 120.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1.0\",model_name=\"Qwen/Qwen3-32B\"}": 120.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1.5\",model_name=\"Qwen/Qwen3-32B\"}": 122.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"2.0\",model_name=\"Qwen/Qwen3-32B\"}": 123.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"2.5\",model_name=\"Qwen/Qwen3-32B\"}": 125.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"5.0\",model_name=\"Qwen/Qwen3-32B\"}": 129.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"10.0\",model_name=\"Qwen/Qwen3-32B\"}": 142.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"15.0\",model_name=\"Qwen/Qwen3-32B\"}": 151.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"20.0\",model_name=\"Qwen/Qwen3-32B\"}": 158.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"30.0\",model_name=\"Qwen/Qwen3-32B\"}": 180.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"40.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"50.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"60.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"120.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"240.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"480.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"960.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1920.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"7680.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 1327.642050044611
+    },
+    "http://localhost:8121": {
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1.0\",model_name=\"Qwen/Qwen3-32B\"}": 19.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8.0\",model_name=\"Qwen/Qwen3-32B\"}": 290.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16.0\",model_name=\"Qwen/Qwen3-32B\"}": 1048.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"32.0\",model_name=\"Qwen/Qwen3-32B\"}": 2893.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"64.0\",model_name=\"Qwen/Qwen3-32B\"}": 2893.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"128.0\",model_name=\"Qwen/Qwen3-32B\"}": 2893.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"256.0\",model_name=\"Qwen/Qwen3-32B\"}": 2893.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"512.0\",model_name=\"Qwen/Qwen3-32B\"}": 2893.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1024.0\",model_name=\"Qwen/Qwen3-32B\"}": 2893.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"2048.0\",model_name=\"Qwen/Qwen3-32B\"}": 2893.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"4096.0\",model_name=\"Qwen/Qwen3-32B\"}": 2894.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8192.0\",model_name=\"Qwen/Qwen3-32B\"}": 2909.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16384.0\",model_name=\"Qwen/Qwen3-32B\"}": 2960.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\"}": 3026.0,
+      "vllm:iteration_tokens_total_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 3026.0,
+      "vllm:iteration_tokens_total_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 2233041.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.3\",model_name=\"Qwen/Qwen3-32B\"}": 108.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.5\",model_name=\"Qwen/Qwen3-32B\"}": 108.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.8\",model_name=\"Qwen/Qwen3-32B\"}": 113.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1.0\",model_name=\"Qwen/Qwen3-32B\"}": 113.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1.5\",model_name=\"Qwen/Qwen3-32B\"}": 119.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"2.0\",model_name=\"Qwen/Qwen3-32B\"}": 119.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"2.5\",model_name=\"Qwen/Qwen3-32B\"}": 122.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"5.0\",model_name=\"Qwen/Qwen3-32B\"}": 130.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"10.0\",model_name=\"Qwen/Qwen3-32B\"}": 138.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"15.0\",model_name=\"Qwen/Qwen3-32B\"}": 148.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"20.0\",model_name=\"Qwen/Qwen3-32B\"}": 158.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"30.0\",model_name=\"Qwen/Qwen3-32B\"}": 180.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"40.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"50.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"60.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"120.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"240.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"480.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"960.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1920.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"7680.0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 192.0,
+      "vllm:request_queue_time_seconds_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 1340.7908982587978
+    }
+  },
+  "run": {
+    "config": "C2",
+    "phase": "full",
+    "sessions": 48,
+    "turns": 8,
+    "run_id": "20261129T061725.335253Z",
+    "routing": {
+      "distinct_sessions_served": {
+        "http://localhost:8120": 24,
+        "http://localhost:8121": 24
+      },
+      "final_sticky_assignments": {
+        "http://localhost:8120": [
+          "s48-00",
+          "s48-02",
+          "s48-05",
+          "s48-06",
+          "s48-11",
+          "s48-12",
+          "s48-13",
+          "s48-17",
+          "s48-18",
+          "s48-22",
+          "s48-23",
+          "s48-24",
+          "s48-25",
+          "s48-28",
+          "s48-31",
+          "s48-32",
+          "s48-33",
+          "s48-35",
+          "s48-38",
+          "s48-39",
+          "s48-41",
+          "s48-44",
+          "s48-46",
+          "s48-47"
+        ],
+        "http://localhost:8121": [
+          "s48-01",
+          "s48-03",
+          "s48-04",
+          "s48-07",
+          "s48-08",
+          "s48-09",
+          "s48-10",
+          "s48-14",
+          "s48-15",
+          "s48-16",
+          "s48-19",
+          "s48-20",
+          "s48-21",
+          "s48-26",
+          "s48-27",
+          "s48-29",
+          "s48-30",
+          "s48-34",
+          "s48-36",
+          "s48-37",
+          "s48-40",
+          "s48-42",
+          "s48-43",
+          "s48-45"
+        ]
+      },
+      "assigned_sessions": {
+        "http://localhost:8120": 24,
+        "http://localhost:8121": 24
+      }
+    },
+    "router_mode": "sticky",
+    "replicas": [
+      "http://localhost:8120",
+      "http://localhost:8121"
+    ],
+    "model": "Qwen/Qwen3-32B",
+    "replica_gpus": {
+      "http://localhost:8120": 2,
+      "http://localhost:8121": 3
+    },
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "vllm_version": "0.21.0",
+    "seed": 0,
+    "calibration": {
+      "system": {
+        "words": 1998,
+        "sample_tokens": 2048,
+        "target_tokens": 2048
+      },
+      "task": {
+        "words": 1006,
+        "sample_tokens": 1024,
+        "target_tokens": 1024
+      },
+      "tool": {
+        "words": 2021,
+        "sample_tokens": 2048,
+        "target_tokens": 2048
+      }
+    },
+    "attempted": 384,
+    "errors": 0,
+    "status": "complete",
+    "stop_reasons": [],
+    "elapsed_seconds": 294.70135260839015
+  },
+  "path": "results/C2/full-S48-T8-20261129T063540.137451Z/run.json",
+  "first_p50": 2.0353642469272017,
+  "first_p95": 3.0988896322902293,
+  "later_p50": 3.0707192006520927,
+  "later_p95": 35.773823076626286,
+  "e2e_p95": 74.91602964797056,
+  "valid": true,
+  "counter_increases": {
+    "vllm:num_preemptions_total": 2,
+    "vllm:prefix_cache_hits_total": 9763568,
+    "vllm:prefix_cache_queries_total": 50976038
+  },
+  "preemptions": 2,
+  "request_hit_pct": 38.282979025923176,
+  "prefix_hit_pct": 19.15325000346241,
+  "prefix_hit_rate": 0.1915325000346241,
+  "peak_kv": 0.9994264958898872,
+  "peak_waiting": 11.0,
+  "peak_running": {
+    "http://localhost:8120": 24.0,
+    "http://localhost:8121": 24.0
+  },
+  "context_max": 19911,
+  "context_min": 19639,
+  "by_turn": {
+    "1": {
+      "http://localhost:8121": 24,
+      "http://localhost:8120": 24
+    },
+    "2": {
+      "http://localhost:8121": 24,
+      "http://localhost:8120": 24
+    },
+    "3": {
+      "http://localhost:8121": 24,
+      "http://localhost:8120": 24
+    },
+    "4": {
+      "http://localhost:8121": 24,
+      "http://localhost:8120": 24
+    },
+    "5": {
+      "http://localhost:8121": 24,
+      "http://localhost:8120": 24
+    },
+    "6": {
+      "http://localhost:8121": 24,
+      "http://localhost:8120": 24
+    },
+    "7": {
+      "http://localhost:8121": 24,
+      "http://localhost:8120": 24
+    },
+    "8": {
+      "http://localhost:8121": 24,
+      "http://localhost:8120": 24
+    }
+  },
+  "turns_path": "results/C2/full-S48-T8-20261129T063540.137451Z/turns.jsonl",
+  "metrics_path": "results/C2/full-S48-T8-20261129T063540.137451Z/metrics.jsonl"
+}

@@ -1,0 +1,41 @@
+{
+  "config": "C4",
+  "run_id": "20261129T064043.730328Z",
+  "vllm_version": "0.21.0",
+  "timestamp": "20261129T065556.898705Z",
+  "gpu_samples": [
+    {
+      "timestamp": "20261129T065556.656215Z",
+      "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+      "index": 2,
+      "used_mib": 5.0,
+      "gpu_util_percent": 0.0,
+      "pids": []
+    },
+    {
+      "timestamp": "20261129T065556.898507Z",
+      "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+      "index": 3,
+      "used_mib": 0.0,
+      "gpu_util_percent": 0.0,
+      "pids": []
+    }
+  ],
+  "live_study_pids": [],
+  "errors": [],
+  "memory_released": true,
+  "source": "results/C4/released-20261129T065556.898715Z.json",
+  "host_memory": {
+    "samples": [
+      {
+        "timestamp": "20261129T065557.105394Z",
+        "MemAvailable_KiB": 1133523864
+      }
+    ],
+    "final_KiB": 1133523864,
+    "baseline_min_KiB": 1133010052,
+    "delta_from_min_KiB": 513812,
+    "delta_from_prelaunch_KiB": 479316,
+    "recovered": true
+  }
+}

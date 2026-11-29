@@ -1,0 +1,482 @@
+{
+  "external_counter_deltas_by_replica": {
+    "http://localhost:8120": {
+      "vllm:external_prefix_cache_hits_total": 0.0,
+      "vllm:external_prefix_cache_queries_total": 141236.0
+    },
+    "http://localhost:8121": {
+      "vllm:external_prefix_cache_hits_total": 0.0,
+      "vllm:external_prefix_cache_queries_total": 141116.0
+    }
+  },
+  "kv_transfers": {
+    "http://localhost:8120": {
+      "metadata": [
+        "# HELP vllm:kv_offload_size Histogram of KV offload transfer size, in bytes.",
+        "# HELP vllm:kv_offload_size_created Histogram of KV offload transfer size, in bytes.",
+        "# HELP vllm:kv_offload_total_bytes_created Number of bytes offloaded by KV connector",
+        "# HELP vllm:kv_offload_total_bytes_total Number of bytes offloaded by KV connector",
+        "# HELP vllm:kv_offload_total_time_created Total time measured by all KV offloading operations",
+        "# HELP vllm:kv_offload_total_time_total Total time measured by all KV offloading operations",
+        "# TYPE vllm:kv_offload_size histogram",
+        "# TYPE vllm:kv_offload_size_created gauge",
+        "# TYPE vllm:kv_offload_total_bytes_created gauge",
+        "# TYPE vllm:kv_offload_total_bytes_total counter",
+        "# TYPE vllm:kv_offload_total_time_created gauge",
+        "# TYPE vllm:kv_offload_total_time_total counter"
+      ],
+      "series": {
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 620.0,
+          "final": 1876.0,
+          "first_sample_index": 0,
+          "delta": 1256.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"1.5e+08\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 588.0,
+          "final": 1773.0,
+          "first_sample_index": 0,
+          "delta": 1185.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"1e+06\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 0.0,
+          "final": 0.0,
+          "first_sample_index": 0,
+          "delta": 0.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"1e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 587.0,
+          "final": 1770.0,
+          "first_sample_index": 0,
+          "delta": 1183.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"1e+08\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 588.0,
+          "final": 1773.0,
+          "first_sample_index": 0,
+          "delta": 1185.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"2e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 587.0,
+          "final": 1770.0,
+          "first_sample_index": 0,
+          "delta": 1183.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"2e+08\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 588.0,
+          "final": 1773.0,
+          "first_sample_index": 0,
+          "delta": 1185.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"4e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 587.0,
+          "final": 1770.0,
+          "first_sample_index": 0,
+          "delta": 1183.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"5e+06\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 587.0,
+          "final": 1770.0,
+          "first_sample_index": 0,
+          "delta": 1183.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"6e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 588.0,
+          "final": 1772.0,
+          "first_sample_index": 0,
+          "delta": 1184.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"8e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 588.0,
+          "final": 1773.0,
+          "first_sample_index": 0,
+          "delta": 1185.0
+        },
+        "vllm:kv_offload_size_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 620.0,
+          "final": 1876.0,
+          "first_sample_index": 0,
+          "delta": 1256.0
+        },
+        "vllm:kv_offload_size_created{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 1795931295.0483067,
+          "final": 1795931295.0483067,
+          "first_sample_index": 0
+        },
+        "vllm:kv_offload_size_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 21449670656.0,
+          "final": 63325601792.0,
+          "first_sample_index": 0,
+          "delta": 41875931136.0
+        },
+        "vllm:kv_offload_total_bytes_created{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 1795931295.0483422,
+          "final": 1795931295.0483422,
+          "first_sample_index": 0
+        },
+        "vllm:kv_offload_total_bytes_total{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 21449670656.0,
+          "final": 63325601792.0,
+          "first_sample_index": 0,
+          "delta": 41875931136.0
+        },
+        "vllm:kv_offload_total_time_created{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 1795931295.0483491,
+          "final": 1795931295.0483491,
+          "first_sample_index": 0
+        },
+        "vllm:kv_offload_total_time_total{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 0.40684160041809025,
+          "final": 1.1696561936661585,
+          "first_sample_index": 0,
+          "delta": 0.7628145932480682
+        }
+      }
+    },
+    "http://localhost:8121": {
+      "metadata": [
+        "# HELP vllm:kv_offload_size Histogram of KV offload transfer size, in bytes.",
+        "# HELP vllm:kv_offload_size_created Histogram of KV offload transfer size, in bytes.",
+        "# HELP vllm:kv_offload_total_bytes_created Number of bytes offloaded by KV connector",
+        "# HELP vllm:kv_offload_total_bytes_total Number of bytes offloaded by KV connector",
+        "# HELP vllm:kv_offload_total_time_created Total time measured by all KV offloading operations",
+        "# HELP vllm:kv_offload_total_time_total Total time measured by all KV offloading operations",
+        "# TYPE vllm:kv_offload_size histogram",
+        "# TYPE vllm:kv_offload_size_created gauge",
+        "# TYPE vllm:kv_offload_total_bytes_created gauge",
+        "# TYPE vllm:kv_offload_total_bytes_total counter",
+        "# TYPE vllm:kv_offload_total_time_created gauge",
+        "# TYPE vllm:kv_offload_total_time_total counter"
+      ],
+      "series": {
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 625.0,
+          "final": 1872.0,
+          "first_sample_index": 0,
+          "delta": 1247.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"1.5e+08\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"1e+06\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 0.0,
+          "final": 0.0,
+          "first_sample_index": 0,
+          "delta": 0.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"1e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"1e+08\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"2e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"2e+08\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"4e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"5e+06\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"6e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_bucket{engine=\"0\",le=\"8e+07\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 593.0,
+          "final": 1775.0,
+          "first_sample_index": 0,
+          "delta": 1182.0
+        },
+        "vllm:kv_offload_size_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 625.0,
+          "final": 1872.0,
+          "first_sample_index": 0,
+          "delta": 1247.0
+        },
+        "vllm:kv_offload_size_created{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 1795931303.6704118,
+          "final": 1795931303.6704118,
+          "first_sample_index": 0
+        },
+        "vllm:kv_offload_size_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 21483225088.0,
+          "final": 63313018880.0,
+          "first_sample_index": 0,
+          "delta": 41829793792.0
+        },
+        "vllm:kv_offload_total_bytes_created{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 1795931303.6704478,
+          "final": 1795931303.6704478,
+          "first_sample_index": 0
+        },
+        "vllm:kv_offload_total_bytes_total{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 21483225088.0,
+          "final": 63313018880.0,
+          "first_sample_index": 0,
+          "delta": 41829793792.0
+        },
+        "vllm:kv_offload_total_time_created{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 1795931303.6704547,
+          "final": 1795931303.6704547,
+          "first_sample_index": 0
+        },
+        "vllm:kv_offload_total_time_total{engine=\"0\",model_name=\"Qwen/Qwen3-32B\",transfer_type=\"GPU_to_CPU\"}": {
+          "baseline": 0.41142656165361474,
+          "final": 1.1739656371176215,
+          "first_sample_index": 0,
+          "delta": 0.7625390754640067
+        }
+      }
+    }
+  },
+  "external_hit_tokens": 0,
+  "external_query_tokens": 282352,
+  "histogram_deltas": {
+    "http://localhost:8120": {
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1.0\",model_name=\"Qwen/Qwen3-32B\"}": 11.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"32.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"64.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"128.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"256.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"512.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1024.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"2048.0\",model_name=\"Qwen/Qwen3-32B\"}": 2395.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"4096.0\",model_name=\"Qwen/Qwen3-32B\"}": 2397.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8192.0\",model_name=\"Qwen/Qwen3-32B\"}": 2401.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16384.0\",model_name=\"Qwen/Qwen3-32B\"}": 2409.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\"}": 2426.0,
+      "vllm:iteration_tokens_total_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 2426.0,
+      "vllm:iteration_tokens_total_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 745579.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.3\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.5\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.8\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1.5\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"2.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"2.5\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"5.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"10.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"15.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"20.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"30.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"40.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"50.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"60.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"120.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"240.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"480.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"960.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1920.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"7680.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 0.3149338234215975
+    },
+    "http://localhost:8121": {
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1.0\",model_name=\"Qwen/Qwen3-32B\"}": 1.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"32.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"64.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"128.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"256.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"512.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1024.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"2048.0\",model_name=\"Qwen/Qwen3-32B\"}": 2410.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"4096.0\",model_name=\"Qwen/Qwen3-32B\"}": 2411.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8192.0\",model_name=\"Qwen/Qwen3-32B\"}": 2419.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16384.0\",model_name=\"Qwen/Qwen3-32B\"}": 2436.0,
+      "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\"}": 2452.0,
+      "vllm:iteration_tokens_total_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 2452.0,
+      "vllm:iteration_tokens_total_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 745059.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.3\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.5\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"0.8\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1.5\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"2.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"2.5\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"5.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"10.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"15.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"20.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"30.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"40.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"50.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"60.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"120.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"240.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"480.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"960.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"1920.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"7680.0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_bucket{engine=\"0\",le=\"+Inf\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_count{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 64.0,
+      "vllm:request_queue_time_seconds_sum{engine=\"0\",model_name=\"Qwen/Qwen3-32B\"}": 0.0003906618803739548
+    }
+  },
+  "run": {
+    "config": "C4",
+    "phase": "full",
+    "sessions": 16,
+    "turns": 8,
+    "run_id": "20261129T053809.289888Z",
+    "routing": {
+      "distinct_sessions_served": {
+        "http://localhost:8120": 8,
+        "http://localhost:8121": 8
+      },
+      "final_sticky_assignments": {
+        "http://localhost:8120": [
+          "s16-00",
+          "s16-02",
+          "s16-05",
+          "s16-06",
+          "s16-07",
+          "s16-10",
+          "s16-12",
+          "s16-15"
+        ],
+        "http://localhost:8121": [
+          "s16-01",
+          "s16-03",
+          "s16-04",
+          "s16-08",
+          "s16-09",
+          "s16-11",
+          "s16-13",
+          "s16-14"
+        ]
+      },
+      "assigned_sessions": {
+        "http://localhost:8120": 8,
+        "http://localhost:8121": 8
+      }
+    },
+    "router_mode": "sticky",
+    "replicas": [
+      "http://localhost:8120",
+      "http://localhost:8121"
+    ],
+    "model": "Qwen/Qwen3-32B",
+    "replica_gpus": {
+      "http://localhost:8120": 2,
+      "http://localhost:8121": 3
+    },
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "vllm_version": "0.21.0",
+    "seed": 0,
+    "calibration": {
+      "system": {
+        "words": 1998,
+        "sample_tokens": 2048,
+        "target_tokens": 2048
+      },
+      "task": {
+        "words": 1006,
+        "sample_tokens": 1024,
+        "target_tokens": 1024
+      },
+      "tool": {
+        "words": 2021,
+        "sample_tokens": 2048,
+        "target_tokens": 2048
+      }
+    },
+    "attempted": 128,
+    "errors": 0,
+    "status": "complete",
+    "stop_reasons": [],
+    "elapsed_seconds": 83.27214725501835
+  },
+  "path": "results/C4/full-S16-T8-20261129T054944.365799Z/run.json",
+  "first_p50": 1.0111188213340938,
+  "first_p95": 1.0844997023232281,
+  "later_p50": 1.632406865246594,
+  "later_p95": 3.293366731377318,
+  "e2e_p95": 12.23720868951641,
+  "valid": true,
+  "counter_increases": {
+    "vllm:num_preemptions_total": 0,
+    "vllm:prefix_cache_hits_total": 1169968,
+    "vllm:prefix_cache_queries_total": 1452320
+  },
+  "preemptions": 0,
+  "request_hit_pct": 80.55855458852044,
+  "prefix_hit_pct": 80.55855458852044,
+  "prefix_hit_rate": 0.8055855458852044,
+  "peak_kv": 0.575606958516536,
+  "peak_waiting": 3.0,
+  "peak_running": {
+    "http://localhost:8120": 8.0,
+    "http://localhost:8121": 8.0
+  },
+  "context_max": 19911,
+  "context_min": 19873,
+  "by_turn": {
+    "1": {
+      "http://localhost:8121": 8,
+      "http://localhost:8120": 8
+    },
+    "2": {
+      "http://localhost:8121": 8,
+      "http://localhost:8120": 8
+    },
+    "3": {
+      "http://localhost:8121": 8,
+      "http://localhost:8120": 8
+    },
+    "4": {
+      "http://localhost:8121": 8,
+      "http://localhost:8120": 8
+    },
+    "5": {
+      "http://localhost:8120": 8,
+      "http://localhost:8121": 8
+    },
+    "6": {
+      "http://localhost:8120": 8,
+      "http://localhost:8121": 8
+    },
+    "7": {
+      "http://localhost:8120": 8,
+      "http://localhost:8121": 8
+    },
+    "8": {
+      "http://localhost:8120": 8,
+      "http://localhost:8121": 8
+    }
+  },
+  "turns_path": "results/C4/full-S16-T8-20261129T054944.365799Z/turns.jsonl",
+  "metrics_path": "results/C4/full-S16-T8-20261129T054944.365799Z/metrics.jsonl"
+}

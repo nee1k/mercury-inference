@@ -96,7 +96,7 @@ def controllers(config, run_id, gpus, ports):
         command = [str(ROOT / "serve.sh"), config, str(gpu), str(port), *CONFIGS[config][1]]
         env = {**os.environ, "MERCURY_AGENT_STUDY_RUN_ID": run_id}
         launchers.append(subprocess.Popen(command, env=env))
-    expires = time.monotonic() + 950
+    expires = time.monotonic() + int(os.environ.get("MERCURY_REPLICA_STARTUP_SECONDS", "900")) + 50
     while any(process.poll() is None for process in launchers):
         if time.monotonic() >= expires:
             raise TimeoutError("Replica startup exceeded the controller deadline")
@@ -182,7 +182,7 @@ def select_ports(ports):
     raise RuntimeError("Fewer than three study ports are free")
 
 
-def run_config(config, phase, gpus, ports):
+def run_config(config, phase, gpus, ports, *, repeat=False):
     if phase == "checks-only":
         if config != "C2":
             raise ValueError("checks-only requires C2")
@@ -211,7 +211,7 @@ def run_config(config, phase, gpus, ports):
             return False
         if config == "C4":
             sweep["prelaunch"] = relative(folder / f"prelaunch-{run_id}.json")
-        gpus = select_gpus(gpus, folder, run_id, exact=config in (BF16_CHECKS, "C3", "C4"))
+        gpus = select_gpus(gpus, folder, run_id, exact=repeat or config in (BF16_CHECKS, "C3", "C4"))
         ports = select_ports(ports)
         replicas = tuple(base_url(port) for port in ports[:2])
         print(f"Starting {config} {phase} on GPUs {gpus}, replicas {replicas}", flush=True)
@@ -274,22 +274,23 @@ def run_config(config, phase, gpus, ports):
             path = folder / f"{prefix}-{run_id}.json"
             save(path, sweep)
             print(f"Checkpoint evidence: {path}", flush=True)
-            if config == "C1":
-                if phase == "full" and sweep["status"] == "complete":
-                    write_paper_values({"C1": (path, sweep)},
-                                       RESULTS / "paper_values_c1_rerun.json",
+            if not repeat:
+                if config == "C1":
+                    if phase == "full" and sweep["status"] == "complete":
+                        write_paper_values({"C1": (path, sweep)},
+                                           RESULTS / "paper_values_c1_rerun.json",
+                                           include_request_hits=True)
+                elif config in ("C3", "C4") and sweep["status"] == "complete":
+                    write_paper_values({config: (path, sweep)}, RESULTS / f"paper_values_{config.lower()}.json",
                                        include_request_hits=True)
-            elif config in ("C3", "C4") and sweep["status"] == "complete":
-                write_paper_values({config: (path, sweep)}, RESULTS / f"paper_values_{config.lower()}.json",
-                                   include_request_hits=True)
-            elif config not in (BF16_CHECKS, "C3", "C4"):
-                write_paper_values(current_sweeps())
-            if config == "C1" and phase == "full" and sweep["status"] == "complete":
-                for gpu in gpus:
-                    c1_probe.record(["c1_probe.py", "copies", str(gpu)], study_python=True)
-            if config not in (BF16_CHECKS, "C3", "C4"):
-                summary = make_summary()
-                print(f"Summary contains {len(summary)} runs", flush=True)
+                elif config not in (BF16_CHECKS, "C3", "C4"):
+                    write_paper_values(current_sweeps())
+                if config == "C1" and phase == "full" and sweep["status"] == "complete":
+                    for gpu in gpus:
+                        c1_probe.record(["c1_probe.py", "copies", str(gpu)], study_python=True)
+                if config not in (BF16_CHECKS, "C3", "C4"):
+                    summary = make_summary()
+                    print(f"Summary contains {len(summary)} runs", flush=True)
     return sweep["status"] == "complete"
 
 
@@ -299,9 +300,10 @@ if __name__ == "__main__":
     parser.add_argument("phase", choices=("dry-run", "full", "checks-only"))
     parser.add_argument("--gpus", nargs=2, type=int, choices=range(4), default=(2, 3))
     parser.add_argument("--ports", nargs=3, type=int)
+    parser.add_argument("--repeat", action="store_true", help="Keep the original paper summaries")
     args = parser.parse_args()
     try:
-        ok = run_config(args.config, args.phase, args.gpus, args.ports)
+        ok = run_config(args.config, args.phase, args.gpus, args.ports, repeat=args.repeat)
     except Exception as exc:
         folder = BF16_CHECKS if args.config == "C2" and args.phase == "checks-only" else args.config
         save(RESULTS / folder / f"failure-{stamp()}.json",

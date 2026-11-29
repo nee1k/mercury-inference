@@ -117,6 +117,17 @@ def scrape(base, *, include_transfers=False):
     with request(base, "/metrics", timeout=1) as response:
         raw = response.read().decode()
     metrics = metric_values(raw)
+    histograms = {}
+    for line in raw.splitlines():
+        match = LINE.fullmatch(line)
+        if not match:
+            continue
+        key = line[:match.start("value")].rstrip()
+        if match["name"].startswith(("vllm:request_queue_time_seconds_", "vllm:iteration_tokens_total_")) and match["name"].endswith(("_bucket", "_sum", "_count")):
+            histograms[key] = float(match["value"])
+        elif match["name"] == "vllm:num_requests_waiting_by_reason":
+            metrics[key] = float(match["value"])
+    metrics["histograms"] = histograms
     if include_transfers:
         metrics["kv_transfers"] = transfer_metrics(raw)
     return metrics

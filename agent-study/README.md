@@ -93,3 +93,7 @@ The router probes each live replica every second. After GPU 3 fails its health c
 Each logical turn has one trace row with its attempts and history digest. TTFT measures the successful request through its first token, including router admission. End-to-end time starts with the original attempt. Each session's first moved turn also records the original-turn-to-token and upstream-dispatch-to-token intervals. Detect time ends at the first moved dispatch. Survivor preemption counts use the last sample before injection as their baseline. Aggregate engine counters include GPU 3 through its final available sample.
 
 At 24 sessions, each configuration recovered all 12 displaced sessions. First moved turn p95 TTFT was 18.032 s for F2, 70.836 s with the 14-session cap, and 17.564 s with F3's FP8 KV cache. Run `python -B agent-study/summarize_failover.py` to validate the checkpoints and regenerate the H5 table and paper values. [Results](results/summary.md#h5-failover-at-24-sessions) · [Paper values](results/paper_values_failover.json)
+
+### C2 and C4 repeats
+
+Use the full controller with `--gpus 2 3 --repeat` to preserve the original paper summaries. Each load records per-replica queue-time and iteration-token histogram changes and samples waiting requests by reason. Run `python agent-study/repeat_values.py` from the repository root after all four repeats to validate the evidence and generate the [repeat values](results/paper_values_repeats.json) and [comparison tables](results/summary.md#c2-and-c4-repeat-sweeps).

@@ -1,0 +1,281 @@
+{
+  "config": "C4",
+  "run_id": "20261129T053809.289888Z",
+  "vllm_version": "0.21.0",
+  "timestamp": "20261129T055803.954342Z",
+  "gpu_samples": [
+    {
+      "timestamp": "20261129T055803.572120Z",
+      "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+      "index": 2,
+      "used_mib": 5.0,
+      "gpu_util_percent": 0.0,
+      "pids": []
+    },
+    {
+      "timestamp": "20261129T055803.954132Z",
+      "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+      "index": 3,
+      "used_mib": 0.0,
+      "gpu_util_percent": 0.0,
+      "pids": []
+    }
+  ],
+  "live_study_pids": [],
+  "errors": [],
+  "memory_released": true,
+  "source": "results/C4/released-20261129T055803.954351Z.json",
+  "host_memory": {
+    "samples": [
+      {
+        "timestamp": "20261129T055804.071336Z",
+        "MemAvailable_KiB": 1133730284
+      },
+      {
+        "timestamp": "20261129T055806.071537Z",
+        "MemAvailable_KiB": 1133721232
+      },
+      {
+        "timestamp": "20261129T055808.071742Z",
+        "MemAvailable_KiB": 1133732316
+      },
+      {
+        "timestamp": "20261129T055810.071949Z",
+        "MemAvailable_KiB": 1133744100
+      },
+      {
+        "timestamp": "20261129T055812.072174Z",
+        "MemAvailable_KiB": 1133759360
+      },
+      {
+        "timestamp": "20261129T055814.072394Z",
+        "MemAvailable_KiB": 1133777984
+      },
+      {
+        "timestamp": "20261129T055816.072587Z",
+        "MemAvailable_KiB": 1133807516
+      },
+      {
+        "timestamp": "20261129T055818.072784Z",
+        "MemAvailable_KiB": 1133813076
+      },
+      {
+        "timestamp": "20261129T055820.072975Z",
+        "MemAvailable_KiB": 1133824948
+      },
+      {
+        "timestamp": "20261129T055822.073146Z",
+        "MemAvailable_KiB": 1133833024
+      },
+      {
+        "timestamp": "20261129T055824.073331Z",
+        "MemAvailable_KiB": 1133839484
+      },
+      {
+        "timestamp": "20261129T055826.073497Z",
+        "MemAvailable_KiB": 1133847600
+      },
+      {
+        "timestamp": "20261129T055828.073662Z",
+        "MemAvailable_KiB": 1133848000
+      },
+      {
+        "timestamp": "20261129T055830.073929Z",
+        "MemAvailable_KiB": 1133849936
+      },
+      {
+        "timestamp": "20261129T055832.074137Z",
+        "MemAvailable_KiB": 1133848480
+      },
+      {
+        "timestamp": "20261129T055834.074332Z",
+        "MemAvailable_KiB": 1133855820
+      },
+      {
+        "timestamp": "20261129T055836.074524Z",
+        "MemAvailable_KiB": 1133843404
+      },
+      {
+        "timestamp": "20261129T055838.074734Z",
+        "MemAvailable_KiB": 1133827676
+      },
+      {
+        "timestamp": "20261129T055840.074911Z",
+        "MemAvailable_KiB": 1133837108
+      },
+      {
+        "timestamp": "20261129T055842.075094Z",
+        "MemAvailable_KiB": 1133899312
+      },
+      {
+        "timestamp": "20261129T055844.075283Z",
+        "MemAvailable_KiB": 1133900056
+      },
+      {
+        "timestamp": "20261129T055846.075465Z",
+        "MemAvailable_KiB": 1133907440
+      },
+      {
+        "timestamp": "20261129T055848.075641Z",
+        "MemAvailable_KiB": 1133912284
+      },
+      {
+        "timestamp": "20261129T055850.075829Z",
+        "MemAvailable_KiB": 1133916264
+      },
+      {
+        "timestamp": "20261129T055852.076013Z",
+        "MemAvailable_KiB": 1133916364
+      },
+      {
+        "timestamp": "20261129T055854.076214Z",
+        "MemAvailable_KiB": 1133908032
+      },
+      {
+        "timestamp": "20261129T055856.076413Z",
+        "MemAvailable_KiB": 1133911124
+      },
+      {
+        "timestamp": "20261129T055858.076635Z",
+        "MemAvailable_KiB": 1133877980
+      },
+      {
+        "timestamp": "20261129T055900.076853Z",
+        "MemAvailable_KiB": 1133876572
+      },
+      {
+        "timestamp": "20261129T055902.077012Z",
+        "MemAvailable_KiB": 1133897676
+      },
+      {
+        "timestamp": "20261129T055904.077200Z",
+        "MemAvailable_KiB": 1133901480
+      },
+      {
+        "timestamp": "20261129T055906.077380Z",
+        "MemAvailable_KiB": 1133929776
+      },
+      {
+        "timestamp": "20261129T055908.077560Z",
+        "MemAvailable_KiB": 1133936256
+      },
+      {
+        "timestamp": "20261129T055910.077739Z",
+        "MemAvailable_KiB": 1133941092
+      },
+      {
+        "timestamp": "20261129T055912.077944Z",
+        "MemAvailable_KiB": 1133948916
+      },
+      {
+        "timestamp": "20261129T055914.078139Z",
+        "MemAvailable_KiB": 1133952960
+      },
+      {
+        "timestamp": "20261129T055916.078330Z",
+        "MemAvailable_KiB": 1133955260
+      },
+      {
+        "timestamp": "20261129T055918.078498Z",
+        "MemAvailable_KiB": 1133956924
+      },
+      {
+        "timestamp": "20261129T055920.078684Z",
+        "MemAvailable_KiB": 1133945028
+      },
+      {
+        "timestamp": "20261129T055922.078879Z",
+        "MemAvailable_KiB": 1133930724
+      },
+      {
+        "timestamp": "20261129T055924.079060Z",
+        "MemAvailable_KiB": 1133938736
+      },
+      {
+        "timestamp": "20261129T055926.079229Z",
+        "MemAvailable_KiB": 1133971808
+      },
+      {
+        "timestamp": "20261129T055928.079413Z",
+        "MemAvailable_KiB": 1133973008
+      },
+      {
+        "timestamp": "20261129T055930.079602Z",
+        "MemAvailable_KiB": 1133974912
+      },
+      {
+        "timestamp": "20261129T055932.079758Z",
+        "MemAvailable_KiB": 1133981528
+      },
+      {
+        "timestamp": "20261129T055934.079941Z",
+        "MemAvailable_KiB": 1133980104
+      },
+      {
+        "timestamp": "20261129T055936.080108Z",
+        "MemAvailable_KiB": 1133981508
+      },
+      {
+        "timestamp": "20261129T055938.080294Z",
+        "MemAvailable_KiB": 1133968964
+      },
+      {
+        "timestamp": "20261129T055940.080503Z",
+        "MemAvailable_KiB": 1133974684
+      },
+      {
+        "timestamp": "20261129T055942.080706Z",
+        "MemAvailable_KiB": 1133975432
+      },
+      {
+        "timestamp": "20261129T055944.080913Z",
+        "MemAvailable_KiB": 1133988852
+      },
+      {
+        "timestamp": "20261129T055946.081117Z",
+        "MemAvailable_KiB": 1133991724
+      },
+      {
+        "timestamp": "20261129T055948.081294Z",
+        "MemAvailable_KiB": 1133994772
+      },
+      {
+        "timestamp": "20261129T055950.081465Z",
+        "MemAvailable_KiB": 1133997360
+      },
+      {
+        "timestamp": "20261129T055952.081642Z",
+        "MemAvailable_KiB": 1134001832
+      },
+      {
+        "timestamp": "20261129T055954.081877Z",
+        "MemAvailable_KiB": 1133969592
+      },
+      {
+        "timestamp": "20261129T055956.082057Z",
+        "MemAvailable_KiB": 1134002804
+      },
+      {
+        "timestamp": "20261129T055958.082247Z",
+        "MemAvailable_KiB": 1133989796
+      },
+      {
+        "timestamp": "20261129T060000.082444Z",
+        "MemAvailable_KiB": 1133972128
+      },
+      {
+        "timestamp": "20261129T060002.082648Z",
+        "MemAvailable_KiB": 1133965340
+      },
+      {
+        "timestamp": "20261129T060004.071448Z",
+        "MemAvailable_KiB": 1134004468
+      }
+    ],
+    "final_KiB": 1134004468,
+    "baseline_min_KiB": 1136835052,
+    "delta_from_min_KiB": -2830584,
+    "delta_from_prelaunch_KiB": -2830584,
+    "recovered": false
+  }
+}

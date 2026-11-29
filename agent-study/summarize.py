@@ -111,7 +111,13 @@ def summarize_run(path):
              and all(value is not None for value in deltas.values())
              and 0 <= deltas[hits] <= deltas[queries])
     extra = offload_summary(series) if run.get("config") == "C4" else {}
-    if extra:
+    if all(rows and "histograms" in rows[0] for rows in series.values()):
+        extra["histogram_deltas"] = {
+            replica: {key: counter_delta([row["histograms"].get(key) for row in rows])
+                      for key in rows[-1]["histograms"]}
+            for replica, rows in series.items()
+        }
+    if run.get("config") == "C4":
         valid = valid and all(extra[k] is not None for k in ("external_hit_tokens", "external_query_tokens"))
     return {
         **extra, "run": run, "path": path, "first_p50": percentile(first, 0.50),

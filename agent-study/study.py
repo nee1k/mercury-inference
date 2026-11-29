@@ -130,8 +130,8 @@ def launch(name, command, log, **fields):
                     latest["gpu_util_percent"] or latest["uuid"] != fields["gpu_uuid"]):
                 raise RuntimeError(f"GPU {fields['gpu']} changed after the idle check")
         with log.open("xb") as output:
-            # Persist only the three numerical startup messages needed by the study.
-            pattern = (r"Model loading took [0-9.]+ GiB memory and [0-9.]+ seconds|"
+            # Retain only numerical startup evidence.
+            pattern = (r"max_num_batched_tokens=[0-9]+|Model loading took [0-9.]+ GiB memory and [0-9.]+ seconds|"
                        r"GPU KV cache size: [0-9,]+ tokens|"
                        r"Maximum concurrency for [0-9,]+ tokens per request: [0-9.]+x")
             filtered = subprocess.Popen(["grep", "--line-buffered", "-Eo", pattern],

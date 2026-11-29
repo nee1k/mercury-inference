@@ -1,0 +1,20 @@
+{
+  "config": "C2",
+  "run_id": "20261129T044241.622745Z",
+  "results": {
+    "8": "results/C2/full-S8-T8-20261129T044610.492173Z/result.json",
+    "16": "results/C2/full-S16-T8-20261129T044717.912543Z/result.json",
+    "24": "results/C2/full-S24-T8-20261129T044841.197751Z/result.json",
+    "32": "results/C2/full-S32-T8-20261129T045023.223909Z/result.json",
+    "48": "results/C2/full-S48-T8-20261129T045245.286169Z/result.json"
+  },
+  "ready": [
+    "results/C2/gpu2-20261129T044241.622745Z-ready.json",
+    "results/C2/gpu3-20261129T044241.622745Z-ready.json"
+  ],
+  "function_checks": null,
+  "onset_s": 32,
+  "cleanup": "results/C2/released-20261129T045745.208166Z.json",
+  "status": "complete",
+  "vllm_version": "0.21.0"
+}

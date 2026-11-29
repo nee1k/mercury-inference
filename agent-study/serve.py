@@ -69,8 +69,10 @@ def startup_evidence(log):
         concurrency[-1])
     if not (loading and cache_match and concurrency_match):
         raise RuntimeError("Replica startup log is missing model GiB, KV size or 32K concurrency")
+    batch_limits = re.findall(r"max_num_batched_tokens[\s='\":]+([0-9]+)", "\n".join(lines))
     load_line, gib = loading[-1]
     return {
+        **({"max_num_batched_tokens": int(batch_limits[-1])} if batch_limits else {}),
         "load_lines": load, "kv_cache_line": cache[-1],
         "model_loading_line": load_line, "model_loading_gib": float(gib),
         "max_concurrency_line": concurrency[-1],
@@ -112,8 +114,12 @@ def serve(config, gpu, port, supplied):
     )
     print(f"Started {replica} PID {record['pid']} at {url}; log: {log}", flush=True)
     try:
-        while time.monotonic() - start < 900:
-            neighbors(record)
+        while time.monotonic() - start < int(os.environ.get("MERCURY_REPLICA_STARTUP_SECONDS", "900")):
+            try:
+                neighbors(record)
+            except subprocess.TimeoutExpired:
+                # GPU initialization may temporarily block NVML. Recheck before readiness.
+                continue
             try:
                 with request(url, "/health", timeout=2) as response:
                     if response.status == 200:

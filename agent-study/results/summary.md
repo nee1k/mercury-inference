@@ -104,3 +104,72 @@ The 14-session cap queued up to 10 distinct displaced sessions. The longest admi
 F3 moved sessions on turns 5–6 with 12,369–14,596 prompt tokens and 2,064–2,064 cached tokens. 12 of 12 exceeded 2.6 s.
 
 The 32 s estimate represents aggregate prefill work for twelve turn-8 histories. The fixed midpoint injection reached shorter histories. Each full run sampled one load, so queueing and preemption observations apply to 24 sessions. [Paper values](paper_values_failover.json)
+
+## C2 and C4 repeat sweeps
+
+| Sweep | Onset | Preemptions 32 | Preemptions 48 | Peak KV 24 | Peak KV 32 | Later p95 TTFT 32 (s) | Later p95 TTFT 48 (s) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| C2r1 | 48 | 0 | 4 | 78.79% | 99.88% | 9.023 | 35.661 |
+| C2r2 | 32 | 2 | 1 | 85.06% | 99.98% | 10.011 | 32.887 |
+| C2r3 | 32 | 1 | 2 | 85.78% | 99.92% | 5.388 | 35.774 |
+| C4r1 | 32 | 3 | 7 | 85.47% | 99.99% | 3.725 | 14.847 |
+| C4r2 | 48 | 0 | 3 | 85.70% | 99.89% | 4.323 | 14.841 |
+| C4r3 | 32 | 5 | 4 | 85.61% | 100.00% | 4.504 | 16.566 |
+
+| Sweep | Sessions | Mean queue (s) | Share at or under 0.3 s |
+|---|---:|---:|---:|
+| C2r1 | 8 | unavailable | unavailable |
+| C2r1 | 16 | unavailable | unavailable |
+| C2r1 | 24 | unavailable | unavailable |
+| C2r1 | 32 | unavailable | unavailable |
+| C2r1 | 48 | unavailable | unavailable |
+| C2r2 | 8 | 0.000004 | 100.00% |
+| C2r2 | 16 | 0.000888 | 100.00% |
+| C2r2 | 24 | 0.000323 | 100.00% |
+| C2r2 | 32 | 0.698624 | 87.11% |
+| C2r2 | 48 | 6.603474 | 53.39% |
+| C2r3 | 8 | 0.000004 | 100.00% |
+| C2r3 | 16 | 0.009316 | 98.44% |
+| C2r3 | 24 | 0.016148 | 98.96% |
+| C2r3 | 32 | 0.542062 | 80.08% |
+| C2r3 | 48 | 6.949044 | 57.81% |
+| C4r1 | 8 | unavailable | unavailable |
+| C4r1 | 16 | unavailable | unavailable |
+| C4r1 | 24 | unavailable | unavailable |
+| C4r1 | 32 | unavailable | unavailable |
+| C4r1 | 48 | unavailable | unavailable |
+| C4r2 | 8 | 0.000005 | 100.00% |
+| C4r2 | 16 | 0.002463 | 100.00% |
+| C4r2 | 24 | 0.004733 | 99.48% |
+| C4r2 | 32 | 0.285898 | 84.77% |
+| C4r2 | 48 | 2.991256 | 50.78% |
+| C4r3 | 8 | 0.000004 | 100.00% |
+| C4r3 | 16 | 0.000176 | 100.00% |
+| C4r3 | 24 | 0.010444 | 98.44% |
+| C4r3 | 32 | 0.361832 | 87.50% |
+| C4r3 | 48 | 3.022932 | 50.00% |
+
+vLLM 0.21.0 records queue time when a request finishes, from its first QUEUED event to its first SCHEDULED event. This excludes waits after a preemption.
+
+| Sweep | Sessions | Turn 1 mismatches | Later-turn mismatches | Largest absolute token difference |
+|---|---:|---:|---:|---:|
+| C2r2 | 8 | 0 | 34 of 56 | 338 |
+| C2r2 | 16 | 0 | 14 of 112 | 37 |
+| C2r2 | 24 | 0 | 94 of 168 | 259 |
+| C2r2 | 32 | 0 | 118 of 224 | 126 |
+| C2r2 | 48 | 0 | 164 of 336 | 368 |
+| C2r3 | 8 | 0 | 18 of 56 | 83 |
+| C2r3 | 16 | 0 | 7 of 112 | 23 |
+| C2r3 | 24 | 0 | 68 of 168 | 458 |
+| C2r3 | 32 | 0 | 128 of 224 | 231 |
+| C2r3 | 48 | 0 | 213 of 336 | 352 |
+| C4r2 | 8 | 0 | 32 of 56 | 305 |
+| C4r2 | 16 | 0 | 13 of 112 | 10 |
+| C4r2 | 24 | 0 | 101 of 168 | 315 |
+| C4r2 | 32 | 0 | 76 of 224 | 258 |
+| C4r2 | 48 | 0 | 196 of 336 | 423 |
+| C4r3 | 8 | 0 | 25 of 56 | 107 |
+| C4r3 | 16 | 0 | 25 of 112 | 66 |
+| C4r3 | 24 | 0 | 93 of 168 | 315 |
+| C4r3 | 32 | 0 | 67 of 224 | 71 |
+| C4r3 | 48 | 0 | 191 of 336 | 420 |
