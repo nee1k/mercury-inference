@@ -34,3 +34,5 @@
 - Two replica launches stopped before the workload began. The [C4r2 startup archive](results/C4/partial-20261129T050301Z) records a GPU telemetry timeout. The [C2r3 startup archive](results/C2/partial-20261129T061554Z) records a readiness timeout. The retries rechecked GPU identity after a telemetry timeout and allowed up to one hour for C2r3 and C4r3 startup.
 
 - 2026-11-29 PST. All three C3 sweeps served 48 sessions without preemption. Peak KV use at that load was 85.22% for C3r1, 84.60% for C3r2 and 85.13% for C3r3. Later-turn p95 TTFT at 48 sessions was 4.399 s, 3.215 s and 4.565 s respectively. Both repeats passed the five function checks and matched the original turn 1 prompt counts at every load. [Repeat measurements](results/summary.md#c2-c3-and-c4-repeat-sweeps) · [Waiting requests by reason](results/summary.md#waiting-requests-by-reason)
+
+- At 48 sessions, median later-turn p95 TTFT was 4.399 s for C3 and 35.661 s for C2. The [three-sweep figure](results/figures/fig_ttft_sweeps.pdf) shows the median and full range at each load.

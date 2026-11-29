@@ -97,3 +97,5 @@ At 24 sessions, each configuration recovered all 12 displaced sessions. First mo
 ### C2, C3 and C4 repeats
 
 Use the full controller with `--gpus 2 3 --repeat` to preserve the original paper summaries. Each load records per-replica queue-time and iteration-token histogram changes and samples waiting requests by reason. Run `python agent-study/repeat_values.py` from the repository root after all six repeats to validate the evidence and regenerate the comparison tables. [C2 and C4 values](results/paper_values_repeats.json) · [C3 values](results/paper_values_c3_repeats.json) · [Waiting reasons](results/paper_values_wait_reasons.json) · [Comparison tables](results/summary.md#c2-c3-and-c4-repeat-sweeps)
+
+The [TTFT figure across all sweeps](results/figures/fig_ttft_sweeps.pdf) shows the median and full range of three p95 measurements per configuration and load for turns 2 to 8. [Source values](results/figures/fig_ttft_sweeps_values.json)
