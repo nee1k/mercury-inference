@@ -1,0 +1,11 @@
+{
+  "bf16_1_bf16_2_different": 3,
+  "fp8_1_fp8_2_different": 4,
+  "bf16_1_fp8_1_different": 27,
+  "inputs": [
+    "results/quality/bf16-1/questions.jsonl",
+    "results/quality/bf16-2/questions.jsonl",
+    "results/quality/fp8-1/questions.jsonl",
+    "results/quality/fp8-2/questions.jsonl"
+  ]
+}

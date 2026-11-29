@@ -1,0 +1,17 @@
+{
+  "peak_waiting": 0.0,
+  "later_p95": 2.412345424853265,
+  "preemptions": 0,
+  "queue_mean_s": 5.5476484703831375e-06,
+  "queue_share_le_0_3": 1.0,
+  "peak_waiting_capacity": 0.0,
+  "peak_waiting_deferred": 0.0,
+  "gpu2_kv_tokens": 236080,
+  "gpu3_kv_tokens": 236080,
+  "inputs": [
+    "results/C2-budget/large-1/C2/full-S16-T8-20261129T195449.254620Z/result.json",
+    "results/C2-budget/large-1/C2/full-S16-T8-20261129T195449.254620Z/metrics.jsonl",
+    "results/C2-budget/large-1/C2/gpu2-20261129T195209.382798Z-ready.json",
+    "results/C2-budget/large-1/C2/gpu3-20261129T195209.382798Z-ready.json"
+  ]
+}

@@ -1,0 +1,4 @@
+max_num_batched_tokens=32768
+Model loading took 61.03 GiB memory and 8.480381 seconds
+GPU KV cache size: 236,320 tokens
+Maximum concurrency for 32,768 tokens per request: 7.21x

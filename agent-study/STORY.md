@@ -36,3 +36,5 @@
 - 2026-11-29 PST. All three C3 sweeps served 48 sessions without preemption. Peak KV use at that load was 85.22% for C3r1, 84.60% for C3r2 and 85.13% for C3r3. Later-turn p95 TTFT at 48 sessions was 4.399 s, 3.215 s and 4.565 s respectively. Both repeats passed the five function checks and matched the original turn 1 prompt counts at every load. [Repeat measurements](results/summary.md#c2-c3-and-c4-repeat-sweeps) · [Waiting requests by reason](results/summary.md#waiting-requests-by-reason)
 
 - At 48 sessions, median later-turn p95 TTFT was 4.399 s for C3 and 35.661 s for C2. The [three-sweep figure](results/figures/fig_ttft_sweeps.pdf) shows the median and full range at each load.
+
+- FP8 run 1 answered seven fewer GSM8K questions correctly than BF16 run 1. At 16 sessions the larger step budget reduced mean queue time from 1.258 ms to under 0.008 ms in both runs. [Quality](results/paper_values_quality.json) · [Queue measurements](results/paper_values_budget.json)

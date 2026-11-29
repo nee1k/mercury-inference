@@ -1,0 +1,188 @@
+{
+  "2": {
+    "idle": true,
+    "samples": [
+      {
+        "timestamp": "20261129T200037.223069Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200038.225216Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200039.225162Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200040.227945Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200041.225302Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200042.226725Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200043.237348Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200044.225293Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200045.228150Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200046.243054Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200047.225064Z",
+        "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+        "index": 2,
+        "used_mib": 5.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      }
+    ]
+  },
+  "3": {
+    "idle": true,
+    "samples": [
+      {
+        "timestamp": "20261129T200047.468304Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200048.468160Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200049.469355Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200050.472853Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200051.471011Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200052.469738Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200053.469354Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200054.469395Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200055.471405Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200056.469223Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      },
+      {
+        "timestamp": "20261129T200057.471199Z",
+        "uuid": "GPU-0272b154-df04-4071-6e4c-060455dae529",
+        "index": 3,
+        "used_mib": 4.0,
+        "gpu_util_percent": 0.0,
+        "pids": []
+      }
+    ]
+  }
+}

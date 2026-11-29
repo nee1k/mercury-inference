@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.9294920394238059,
+  "graded": 1319,
+  "token_limit": 1,
+  "inputs": [
+    "results/quality/bf16-2/questions.jsonl"
+  ]
+}

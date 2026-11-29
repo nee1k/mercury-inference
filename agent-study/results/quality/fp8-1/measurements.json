@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.9249431387414708,
+  "graded": 1319,
+  "token_limit": 0,
+  "inputs": [
+    "results/quality/fp8-1/questions.jsonl"
+  ]
+}

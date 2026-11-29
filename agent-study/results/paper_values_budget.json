@@ -1,0 +1,164 @@
+{
+  "control_peak_waiting": {
+    "value": 1.0,
+    "display": "1.000000",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.peak_waiting"
+  },
+  "control_later_p95": {
+    "value": 2.3831043490674335,
+    "display": "2.383104",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.later_p95"
+  },
+  "control_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.preemptions"
+  },
+  "control_queue_mean_s": {
+    "value": 0.0012577855159179308,
+    "display": "0.001258",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.queue_mean_s"
+  },
+  "control_queue_share_le_0_3": {
+    "value": 1.0,
+    "display": "1.000000",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.queue_share_le_0_3"
+  },
+  "control_peak_waiting_capacity": {
+    "value": 1.0,
+    "display": "1.000000",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.peak_waiting_capacity"
+  },
+  "control_peak_waiting_deferred": {
+    "value": 0.0,
+    "display": "0.000000",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.peak_waiting_deferred"
+  },
+  "control_gpu2_kv_tokens": {
+    "value": 251104,
+    "display": "251104",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.gpu2_kv_tokens"
+  },
+  "control_gpu3_kv_tokens": {
+    "value": 251104,
+    "display": "251104",
+    "source": "results/C2-budget/control/measurements.json",
+    "json_path": "$.gpu3_kv_tokens"
+  },
+  "large_1_peak_waiting": {
+    "value": 0.0,
+    "display": "0.000000",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.peak_waiting"
+  },
+  "large_1_later_p95": {
+    "value": 2.412345424853265,
+    "display": "2.412345",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.later_p95"
+  },
+  "large_1_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.preemptions"
+  },
+  "large_1_queue_mean_s": {
+    "value": 5.5476484703831375e-06,
+    "display": "0.000006",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.queue_mean_s"
+  },
+  "large_1_queue_share_le_0_3": {
+    "value": 1.0,
+    "display": "1.000000",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.queue_share_le_0_3"
+  },
+  "large_1_peak_waiting_capacity": {
+    "value": 0.0,
+    "display": "0.000000",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.peak_waiting_capacity"
+  },
+  "large_1_peak_waiting_deferred": {
+    "value": 0.0,
+    "display": "0.000000",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.peak_waiting_deferred"
+  },
+  "large_1_gpu2_kv_tokens": {
+    "value": 236080,
+    "display": "236080",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.gpu2_kv_tokens"
+  },
+  "large_1_gpu3_kv_tokens": {
+    "value": 236080,
+    "display": "236080",
+    "source": "results/C2-budget/large-1/measurements.json",
+    "json_path": "$.gpu3_kv_tokens"
+  },
+  "large_2_peak_waiting": {
+    "value": 0.0,
+    "display": "0.000000",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.peak_waiting"
+  },
+  "large_2_later_p95": {
+    "value": 2.5855388290248813,
+    "display": "2.585539",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.later_p95"
+  },
+  "large_2_preemptions": {
+    "value": 0,
+    "display": "0",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.preemptions"
+  },
+  "large_2_queue_mean_s": {
+    "value": 7.592396286781877e-06,
+    "display": "0.000008",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.queue_mean_s"
+  },
+  "large_2_queue_share_le_0_3": {
+    "value": 1.0,
+    "display": "1.000000",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.queue_share_le_0_3"
+  },
+  "large_2_peak_waiting_capacity": {
+    "value": 0.0,
+    "display": "0.000000",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.peak_waiting_capacity"
+  },
+  "large_2_peak_waiting_deferred": {
+    "value": 0.0,
+    "display": "0.000000",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.peak_waiting_deferred"
+  },
+  "large_2_gpu2_kv_tokens": {
+    "value": 236320,
+    "display": "236320",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.gpu2_kv_tokens"
+  },
+  "large_2_gpu3_kv_tokens": {
+    "value": 236320,
+    "display": "236320",
+    "source": "results/C2-budget/large-2/measurements.json",
+    "json_path": "$.gpu3_kv_tokens"
+  }
+}

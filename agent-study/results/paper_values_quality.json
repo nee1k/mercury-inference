@@ -1,0 +1,92 @@
+{
+  "bf16_1_accuracy": {
+    "value": 0.9302501895375285,
+    "display": "0.930250",
+    "source": "results/quality/bf16-1/measurements.json",
+    "json_path": "$.accuracy"
+  },
+  "bf16_1_graded": {
+    "value": 1319,
+    "display": "1319",
+    "source": "results/quality/bf16-1/measurements.json",
+    "json_path": "$.graded"
+  },
+  "bf16_1_token_limit": {
+    "value": 0,
+    "display": "0",
+    "source": "results/quality/bf16-1/measurements.json",
+    "json_path": "$.token_limit"
+  },
+  "bf16_2_accuracy": {
+    "value": 0.9294920394238059,
+    "display": "0.929492",
+    "source": "results/quality/bf16-2/measurements.json",
+    "json_path": "$.accuracy"
+  },
+  "bf16_2_graded": {
+    "value": 1319,
+    "display": "1319",
+    "source": "results/quality/bf16-2/measurements.json",
+    "json_path": "$.graded"
+  },
+  "bf16_2_token_limit": {
+    "value": 1,
+    "display": "1",
+    "source": "results/quality/bf16-2/measurements.json",
+    "json_path": "$.token_limit"
+  },
+  "fp8_1_accuracy": {
+    "value": 0.9249431387414708,
+    "display": "0.924943",
+    "source": "results/quality/fp8-1/measurements.json",
+    "json_path": "$.accuracy"
+  },
+  "fp8_1_graded": {
+    "value": 1319,
+    "display": "1319",
+    "source": "results/quality/fp8-1/measurements.json",
+    "json_path": "$.graded"
+  },
+  "fp8_1_token_limit": {
+    "value": 0,
+    "display": "0",
+    "source": "results/quality/fp8-1/measurements.json",
+    "json_path": "$.token_limit"
+  },
+  "fp8_2_accuracy": {
+    "value": 0.9264594389689158,
+    "display": "0.926459",
+    "source": "results/quality/fp8-2/measurements.json",
+    "json_path": "$.accuracy"
+  },
+  "fp8_2_graded": {
+    "value": 1319,
+    "display": "1319",
+    "source": "results/quality/fp8-2/measurements.json",
+    "json_path": "$.graded"
+  },
+  "fp8_2_token_limit": {
+    "value": 0,
+    "display": "0",
+    "source": "results/quality/fp8-2/measurements.json",
+    "json_path": "$.token_limit"
+  },
+  "quality_bf16_1_bf16_2_different": {
+    "value": 3,
+    "display": "3",
+    "source": "results/quality/measurements.json",
+    "json_path": "$.bf16_1_bf16_2_different"
+  },
+  "quality_fp8_1_fp8_2_different": {
+    "value": 4,
+    "display": "4",
+    "source": "results/quality/measurements.json",
+    "json_path": "$.fp8_1_fp8_2_different"
+  },
+  "quality_bf16_1_fp8_1_different": {
+    "value": 27,
+    "display": "27",
+    "source": "results/quality/measurements.json",
+    "json_path": "$.bf16_1_fp8_1_different"
+  }
+}

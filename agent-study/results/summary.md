@@ -238,3 +238,28 @@ In vLLM 0.21.0, capacity counts requests in the scheduler waiting queue (`vllm/v
 | C3r3 | 24 | 2 | 0 |
 | C3r3 | 32 | 5 | 0 |
 | C3r3 | 48 | 15 | 0 |
+
+## FP8 KV answer quality
+
+Each fresh Qwen3-32B server answered all 1,319 GSM8K main test questions in dataset order on GPU 2, with up to 32 concurrent requests. Each question was one turn with thinking off, temperature zero and a 1,024-token limit. The grader compared the number on the final Answer: line with the reference after ####, ignoring commas and using the last number when the line was absent. C2 used stock BF16 KV. C3 used FP8 KV with default scales and the Hermes parser. [Pinned dataset](https://huggingface.co/datasets/openai/gsm8k/tree/740312add88f781978c0658806c59bc2815b9866/main) · [Measurements](paper_values_quality.json)
+
+| Run | Correct | Graded | Accuracy | Token limit hits |
+|---|---:|---:|---:|---:|
+| BF16-1 | 1227 | 1319 | 93.03% | 0 |
+| BF16-2 | 1226 | 1319 | 92.95% | 1 |
+| FP8-1 | 1220 | 1319 | 92.49% | 0 |
+| FP8-2 | 1222 | 1319 | 92.65% | 0 |
+
+Correctness changed on 3 questions between BF16 runs, 4 between FP8 runs and 27 between the first BF16 and first FP8 runs. FP8 run 1 answered seven fewer questions correctly than BF16 run 1, a gap of 0.53 percentage points. The two BF16 runs differed by one correct answer (0.08 percentage points).
+
+## C2 step token budget at 16 sessions
+
+In vLLM 0.21.0, `vllm/v1/core/sched/scheduler.py:102` resolves the maximum scheduled tokens per step, defaulting to the configured batch token limit. Line 329 initializes the step budget, line 479 subtracts tokens assigned to running requests, and line 529 admits waiting requests only while the remaining budget is positive. Line 783 deducts tokens assigned to each newly scheduled request.
+
+| Run | Step budget | Peak waiting | Capacity | Deferred | Mean queue (ms) | Queue at or below 0.3 s | Later p95 TTFT (s) | Preemptions | GPU 2 KV tokens | GPU 3 KV tokens |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Control | 8,192 | 1 | 1 | 0 | 1.257786 | 100% | 2.383 | 0 | 251,104 | 251,104 |
+| Larger budget 1 | 32,768 | 0 | 0 | 0 | 0.005548 | 100% | 2.412 | 0 | 236,080 | 236,080 |
+| Larger budget 2 | 32,768 | 0 | 0 | 0 | 0.007592 | 100% | 2.586 | 0 | 236,320 | 236,320 |
+
+The larger budget reduced mean queue time in both runs and neither sampled a waiting request. This supports the step budget hypothesis. The samples give no per-request trace of budget exhaustion. Both larger-budget runs also had smaller KV pools and slightly higher later-turn p95 TTFT. [Measurements](paper_values_budget.json)

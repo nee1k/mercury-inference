@@ -1,0 +1,20 @@
+{
+  "config": "C2",
+  "run_id": "20261129T191230.346315Z",
+  "vllm_version": "0.21.0",
+  "timestamp": "20261129T192111.941740Z",
+  "gpu_samples": [
+    {
+      "timestamp": "20261129T192111.941395Z",
+      "uuid": "GPU-f5299d01-a6ce-a4bb-2691-4b5117129ed1",
+      "index": 2,
+      "used_mib": 5.0,
+      "gpu_util_percent": 0.0,
+      "pids": []
+    }
+  ],
+  "live_study_pids": [],
+  "errors": [],
+  "memory_released": true,
+  "source": "results/quality/bf16-1/C2/released-20261129T192111.941750Z.json"
+}

@@ -1,0 +1,25 @@
+{
+  "config": "C2",
+  "flags": [
+    "--host",
+    "127.0.0.1",
+    "--served-model-name",
+    "Qwen/Qwen3-32B",
+    "--dtype",
+    "bfloat16",
+    "--tensor-parallel-size",
+    "1",
+    "--max-model-len",
+    "32768",
+    "--gpu-memory-utilization",
+    "0.90",
+    "--seed",
+    "0",
+    "--distributed-executor-backend",
+    "mp",
+    "--enable-prompt-tokens-details",
+    "--max-num-batched-tokens",
+    "32768"
+  ],
+  "run_id": "20261129T195641.492055Z"
+}
