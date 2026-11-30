@@ -263,3 +263,7 @@ In vLLM 0.21.0, `vllm/v1/core/sched/scheduler.py:102` resolves the maximum sched
 | Larger budget 2 | 32,768 | 0 | 0 | 0 | 0.007592 | 100% | 2.586 | 0 | 236,320 | 236,320 |
 
 The larger budget reduced mean queue time in both runs and neither sampled a waiting request. This supports the step budget hypothesis. The samples give no per-request trace of budget exhaustion. Both larger-budget runs also had smaller KV pools and slightly higher later-turn p95 TTFT. [Measurements](paper_values_budget.json)
+
+## Full-width Figure 4
+
+The [full-width figure](figures/fig_ttft_sweeps_wide.pdf) shows the same 20 later-turn TTFT medians and ranges. Its [draw check](figures/fig_ttft_sweeps_wide_check.json) records the plotted values and text bounds on the 468 by 158.4 pt page.

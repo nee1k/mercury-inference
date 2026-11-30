@@ -38,3 +38,5 @@
 - At 48 sessions, median later-turn p95 TTFT was 4.399 s for C3 and 35.661 s for C2. The [three-sweep figure](results/figures/fig_ttft_sweeps.pdf) shows the median and full range at each load.
 
 - FP8 run 1 answered seven fewer GSM8K questions correctly than BF16 run 1. At 16 sessions the larger step budget reduced mean queue time from 1.258 ms to under 0.008 ms in both runs. [Quality](results/paper_values_quality.json) · [Queue measurements](results/paper_values_budget.json)
+
+[Figure 4 at full text width](results/figures/fig_ttft_sweeps_wide.pdf) compares turns 2 to 8 across configurations.

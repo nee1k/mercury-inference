@@ -101,3 +101,5 @@ Use the full controller with `--gpus 2 3 --repeat` to preserve the original pape
 The [TTFT figure across all sweeps](results/figures/fig_ttft_sweeps.pdf) shows the median and full range of three p95 measurements per configuration and load for turns 2 to 8. [Source values](results/figures/fig_ttft_sweeps_values.json)
 
 The [GSM8K quality check](results/summary.md#fp8-kv-answer-quality) compares four fresh servers, and the [16-session budget check](results/summary.md#c2-step-token-budget-at-16-sessions) compares three C2 replays.
+
+[Full-width Figure 4](results/figures/fig_ttft_sweeps_wide.pdf) shows later-turn p95 TTFT across the twelve sweeps.
